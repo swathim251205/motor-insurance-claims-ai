@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+*.log
+data/vector_db/
+models/
+logs/
+.env
+.pytest_cache/
+*.db

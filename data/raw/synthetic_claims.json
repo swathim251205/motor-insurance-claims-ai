@@ -1,0 +1,3957 @@
+[
+  {
+    "claim_id": "CLM-2026-32038",
+    "policy_number": "POL3082095892",
+    "incident_date": "2025-11-21",
+    "claim_amount": 5272.93,
+    "claim_status": "under_review",
+    "incident_location": "Newcastle, Tyne and Wear",
+    "incident_cause": "mechanical failure",
+    "incident_time": "18:08",
+    "vehicle_type": "truck",
+    "vehicle_year": 2016,
+    "vehicle_mileage": 42892,
+    "claimant_age": 68,
+    "years_as_customer": 14,
+    "previous_claims": 4,
+    "clean_driving_record": false,
+    "injuries": {
+      "severity": "minor injury",
+      "number_injured": 0,
+      "hospitalization_required": false,
+      "medical_treatment_cost": 328.54757503046227
+    },
+    "damage": {
+      "vehicle_damage": [
+        "frame",
+        "windscreen",
+        "interior"
+      ],
+      "estimated_repair_cost": 11434.137184214233,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "high",
+      "fraud_indicators_found": [
+        "multiple recent claims",
+        "conflicting witness statements"
+      ],
+      "confidence_score": 0.915,
+      "recommendation": "DENY"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-26308",
+    "policy_number": "POL5161723845",
+    "incident_date": "2025-12-10",
+    "claim_amount": 24824.94,
+    "claim_status": "approved",
+    "incident_location": "Newcastle, Tyne and Wear",
+    "incident_cause": "side impact collision",
+    "incident_time": "06:54",
+    "vehicle_type": "SUV",
+    "vehicle_year": 2016,
+    "vehicle_mileage": 48595,
+    "claimant_age": 80,
+    "years_as_customer": 16,
+    "previous_claims": 3,
+    "clean_driving_record": true,
+    "injuries": {
+      "severity": "no injury",
+      "number_injured": 0,
+      "hospitalization_required": false,
+      "medical_treatment_cost": 0
+    },
+    "damage": {
+      "vehicle_damage": [
+        "bumper",
+        "bodywork",
+        "frame"
+      ],
+      "estimated_repair_cost": 8749.291146271487,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "low",
+      "fraud_indicators_found": [],
+      "confidence_score": 0.95,
+      "recommendation": "APPROVE"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-47322",
+    "policy_number": "POL1038544533",
+    "incident_date": "2025-12-04",
+    "claim_amount": 46082.38,
+    "claim_status": "under_review",
+    "incident_location": "Newcastle, Tyne and Wear",
+    "incident_cause": "mechanical failure",
+    "incident_time": "04:37",
+    "vehicle_type": "coupe",
+    "vehicle_year": 2024,
+    "vehicle_mileage": 25301,
+    "claimant_age": 44,
+    "years_as_customer": 19,
+    "previous_claims": 5,
+    "clean_driving_record": false,
+    "injuries": {
+      "severity": "severe injury",
+      "number_injured": 1,
+      "hospitalization_required": true,
+      "medical_treatment_cost": 555.1604224949835
+    },
+    "damage": {
+      "vehicle_damage": [
+        "windscreen",
+        "bumper",
+        "bodywork"
+      ],
+      "estimated_repair_cost": 21330.468462241406,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "high",
+      "fraud_indicators_found": [
+        "missing supporting documentation",
+        "inconsistent medical records",
+        "injuries inconsistent with damage"
+      ],
+      "confidence_score": 0.762,
+      "recommendation": "DENY"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-68180",
+    "policy_number": "POL7417478991",
+    "incident_date": "2026-01-23",
+    "claim_amount": 7817.75,
+    "claim_status": "pending",
+    "incident_location": "Edinburgh, Scotland",
+    "incident_cause": "animal strike",
+    "incident_time": "21:03",
+    "vehicle_type": "truck",
+    "vehicle_year": 2016,
+    "vehicle_mileage": 115678,
+    "claimant_age": 72,
+    "years_as_customer": 18,
+    "previous_claims": 0,
+    "clean_driving_record": true,
+    "injuries": {
+      "severity": "minor injury",
+      "number_injured": 2,
+      "hospitalization_required": false,
+      "medical_treatment_cost": 403.1815136030381
+    },
+    "damage": {
+      "vehicle_damage": [
+        "mechanical"
+      ],
+      "estimated_repair_cost": 17773.969989168534,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "medium",
+      "fraud_indicators_found": [
+        "inconsistent medical records"
+      ],
+      "confidence_score": 0.7,
+      "recommendation": "REVIEW"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-12248",
+    "policy_number": "POL8411669585",
+    "incident_date": "2025-12-28",
+    "claim_amount": 9405.42,
+    "claim_status": "pending",
+    "incident_location": "Sheffield, South Yorkshire",
+    "incident_cause": "hit-and-run",
+    "incident_time": "22:27",
+    "vehicle_type": "van",
+    "vehicle_year": 2015,
+    "vehicle_mileage": 19088,
+    "claimant_age": 51,
+    "years_as_customer": 6,
+    "previous_claims": 3,
+    "clean_driving_record": false,
+    "injuries": {
+      "severity": "no injury",
+      "number_injured": 0,
+      "hospitalization_required": false,
+      "medical_treatment_cost": 0
+    },
+    "damage": {
+      "vehicle_damage": [
+        "bumper",
+        "bodywork",
+        "windscreen"
+      ],
+      "estimated_repair_cost": 15725.044595401707,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "high",
+      "fraud_indicators_found": [
+        "injuries inconsistent with damage",
+        "delayed claim reporting"
+      ],
+      "confidence_score": 0.936,
+      "recommendation": "DENY"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-75486",
+    "policy_number": "POL4057800743",
+    "incident_date": "2025-12-30",
+    "claim_amount": 2758.63,
+    "claim_status": "rejected",
+    "incident_location": "Bristol, Somerset",
+    "incident_cause": "hit-and-run",
+    "incident_time": "14:36",
+    "vehicle_type": "coupe",
+    "vehicle_year": 2017,
+    "vehicle_mileage": 104988,
+    "claimant_age": 76,
+    "years_as_customer": 12,
+    "previous_claims": 2,
+    "clean_driving_record": true,
+    "injuries": {
+      "severity": "minor injury",
+      "number_injured": 0,
+      "hospitalization_required": false,
+      "medical_treatment_cost": 213.9233535824131
+    },
+    "damage": {
+      "vehicle_damage": [
+        "windscreen",
+        "interior"
+      ],
+      "estimated_repair_cost": 25331.293241990603,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "high",
+      "fraud_indicators_found": [
+        "injuries inconsistent with damage",
+        "delayed claim reporting",
+        "multiple recent claims"
+      ],
+      "confidence_score": 0.866,
+      "recommendation": "DENY"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-63121",
+    "policy_number": "POL6215314821",
+    "incident_date": "2025-12-27",
+    "claim_amount": 4089.12,
+    "claim_status": "under_review",
+    "incident_location": "London, Greater London",
+    "incident_cause": "weather-related incident",
+    "incident_time": "23:58",
+    "vehicle_type": "hatchback",
+    "vehicle_year": 2016,
+    "vehicle_mileage": 77944,
+    "claimant_age": 58,
+    "years_as_customer": 14,
+    "previous_claims": 4,
+    "clean_driving_record": false,
+    "injuries": {
+      "severity": "no injury",
+      "number_injured": 0,
+      "hospitalization_required": false,
+      "medical_treatment_cost": 0
+    },
+    "damage": {
+      "vehicle_damage": [
+        "bumper"
+      ],
+      "estimated_repair_cost": 20768.010455019576,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "high",
+      "fraud_indicators_found": [
+        "inconsistent medical records",
+        "multiple recent claims",
+        "conflicting witness statements"
+      ],
+      "confidence_score": 0.809,
+      "recommendation": "DENY"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-48080",
+    "policy_number": "POL9975882671",
+    "incident_date": "2025-12-21",
+    "claim_amount": 5730.24,
+    "claim_status": "rejected",
+    "incident_location": "Leeds, West Yorkshire",
+    "incident_cause": "front-end collision",
+    "incident_time": "21:20",
+    "vehicle_type": "van",
+    "vehicle_year": 2011,
+    "vehicle_mileage": 38919,
+    "claimant_age": 32,
+    "years_as_customer": 15,
+    "previous_claims": 4,
+    "clean_driving_record": true,
+    "injuries": {
+      "severity": "critical injury",
+      "number_injured": 2,
+      "hospitalization_required": true,
+      "medical_treatment_cost": 4250.798556469333
+    },
+    "damage": {
+      "vehicle_damage": [
+        "bumper"
+      ],
+      "estimated_repair_cost": 5293.277571668754,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "low",
+      "fraud_indicators_found": [],
+      "confidence_score": 0.95,
+      "recommendation": "APPROVE"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-82971",
+    "policy_number": "POL4484292507",
+    "incident_date": "2025-12-06",
+    "claim_amount": 28148.47,
+    "claim_status": "pending",
+    "incident_location": "Edinburgh, Scotland",
+    "incident_cause": "driver error",
+    "incident_time": "23:50",
+    "vehicle_type": "hatchback",
+    "vehicle_year": 2020,
+    "vehicle_mileage": 72917,
+    "claimant_age": 40,
+    "years_as_customer": 18,
+    "previous_claims": 2,
+    "clean_driving_record": true,
+    "injuries": {
+      "severity": "moderate injury",
+      "number_injured": 2,
+      "hospitalization_required": false,
+      "medical_treatment_cost": 4489.472762731291
+    },
+    "damage": {
+      "vehicle_damage": [
+        "windscreen",
+        "bumper",
+        "frame"
+      ],
+      "estimated_repair_cost": 22855.68066208906,
+      "vehicle_total_loss": true
+    },
+    "fraud_assessment": {
+      "risk_level": "high",
+      "fraud_indicators_found": [
+        "delayed claim reporting",
+        "conflicting witness statements"
+      ],
+      "confidence_score": 0.755,
+      "recommendation": "DENY"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-92668",
+    "policy_number": "POL8401925574",
+    "incident_date": "2026-02-12",
+    "claim_amount": 2535.33,
+    "claim_status": "pending",
+    "incident_location": "Leeds, West Yorkshire",
+    "incident_cause": "driver error",
+    "incident_time": "13:40",
+    "vehicle_type": "motorcycle",
+    "vehicle_year": 2011,
+    "vehicle_mileage": 134374,
+    "claimant_age": 64,
+    "years_as_customer": 26,
+    "previous_claims": 1,
+    "clean_driving_record": true,
+    "injuries": {
+      "severity": "critical injury",
+      "number_injured": 1,
+      "hospitalization_required": true,
+      "medical_treatment_cost": 2177.9167587296756
+    },
+    "damage": {
+      "vehicle_damage": [
+        "bodywork",
+        "windscreen"
+      ],
+      "estimated_repair_cost": 4159.009142995803,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "high",
+      "fraud_indicators_found": [
+        "missing supporting documentation",
+        "conflicting witness statements",
+        "inconsistent medical records"
+      ],
+      "confidence_score": 0.867,
+      "recommendation": "DENY"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-26619",
+    "policy_number": "POL7988505419",
+    "incident_date": "2026-01-25",
+    "claim_amount": 8872.8,
+    "claim_status": "rejected",
+    "incident_location": "Newcastle, Tyne and Wear",
+    "incident_cause": "animal strike",
+    "incident_time": "17:19",
+    "vehicle_type": "van",
+    "vehicle_year": 2022,
+    "vehicle_mileage": 88429,
+    "claimant_age": 22,
+    "years_as_customer": 10,
+    "previous_claims": 3,
+    "clean_driving_record": true,
+    "injuries": {
+      "severity": "critical injury",
+      "number_injured": 2,
+      "hospitalization_required": true,
+      "medical_treatment_cost": 4319.038644297763
+    },
+    "damage": {
+      "vehicle_damage": [
+        "bumper"
+      ],
+      "estimated_repair_cost": 18216.138366528576,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "medium",
+      "fraud_indicators_found": [
+        "delayed claim reporting"
+      ],
+      "confidence_score": 0.7,
+      "recommendation": "REVIEW"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-67532",
+    "policy_number": "POL7399604274",
+    "incident_date": "2026-02-16",
+    "claim_amount": 23327.26,
+    "claim_status": "rejected",
+    "incident_location": "Manchester, Greater Manchester",
+    "incident_cause": "animal strike",
+    "incident_time": "05:21",
+    "vehicle_type": "truck",
+    "vehicle_year": 2022,
+    "vehicle_mileage": 8957,
+    "claimant_age": 60,
+    "years_as_customer": 1,
+    "previous_claims": 5,
+    "clean_driving_record": true,
+    "injuries": {
+      "severity": "critical injury",
+      "number_injured": 2,
+      "hospitalization_required": true,
+      "medical_treatment_cost": 4932.208342358681
+    },
+    "damage": {
+      "vehicle_damage": [
+        "bumper",
+        "interior"
+      ],
+      "estimated_repair_cost": 1257.7663607651284,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "medium",
+      "fraud_indicators_found": [
+        "inconsistent medical records"
+      ],
+      "confidence_score": 0.7,
+      "recommendation": "REVIEW"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-74486",
+    "policy_number": "POL6749846448",
+    "incident_date": "2026-01-06",
+    "claim_amount": 6357.21,
+    "claim_status": "pending",
+    "incident_location": "Bristol, Somerset",
+    "incident_cause": "single-vehicle accident",
+    "incident_time": "13:42",
+    "vehicle_type": "SUV",
+    "vehicle_year": 2024,
+    "vehicle_mileage": 48374,
+    "claimant_age": 76,
+    "years_as_customer": 22,
+    "previous_claims": 5,
+    "clean_driving_record": true,
+    "injuries": {
+      "severity": "severe injury",
+      "number_injured": 1,
+      "hospitalization_required": true,
+      "medical_treatment_cost": 1755.8225886736589
+    },
+    "damage": {
+      "vehicle_damage": [
+        "bumper",
+        "frame",
+        "windscreen"
+      ],
+      "estimated_repair_cost": 17893.43702759643,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "high",
+      "fraud_indicators_found": [
+        "multiple recent claims",
+        "inconsistent medical records",
+        "missing supporting documentation"
+      ],
+      "confidence_score": 0.826,
+      "recommendation": "DENY"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-55135",
+    "policy_number": "POL7051360097",
+    "incident_date": "2026-01-29",
+    "claim_amount": 3361.53,
+    "claim_status": "pending",
+    "incident_location": "Sheffield, South Yorkshire",
+    "incident_cause": "animal strike",
+    "incident_time": "22:17",
+    "vehicle_type": "motorcycle",
+    "vehicle_year": 2019,
+    "vehicle_mileage": 149720,
+    "claimant_age": 80,
+    "years_as_customer": 24,
+    "previous_claims": 5,
+    "clean_driving_record": true,
+    "injuries": {
+      "severity": "critical injury",
+      "number_injured": 3,
+      "hospitalization_required": true,
+      "medical_treatment_cost": 1733.8481175149689
+    },
+    "damage": {
+      "vehicle_damage": [
+        "mechanical",
+        "interior"
+      ],
+      "estimated_repair_cost": 6554.380290552928,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "medium",
+      "fraud_indicators_found": [
+        "inconsistent medical records"
+      ],
+      "confidence_score": 0.7,
+      "recommendation": "REVIEW"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-20806",
+    "policy_number": "POL4128848201",
+    "incident_date": "2025-12-23",
+    "claim_amount": 35421.56,
+    "claim_status": "pending",
+    "incident_location": "Newcastle, Tyne and Wear",
+    "incident_cause": "side impact collision",
+    "incident_time": "00:52",
+    "vehicle_type": "hatchback",
+    "vehicle_year": 2011,
+    "vehicle_mileage": 9870,
+    "claimant_age": 33,
+    "years_as_customer": 25,
+    "previous_claims": 0,
+    "clean_driving_record": true,
+    "injuries": {
+      "severity": "critical injury",
+      "number_injured": 0,
+      "hospitalization_required": true,
+      "medical_treatment_cost": 4132.982510864967
+    },
+    "damage": {
+      "vehicle_damage": [
+        "bodywork",
+        "windscreen"
+      ],
+      "estimated_repair_cost": 18763.84603007951,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "medium",
+      "fraud_indicators_found": [
+        "injuries inconsistent with damage"
+      ],
+      "confidence_score": 0.7,
+      "recommendation": "REVIEW"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-22281",
+    "policy_number": "POL3305568266",
+    "incident_date": "2026-01-30",
+    "claim_amount": 9500.34,
+    "claim_status": "rejected",
+    "incident_location": "Liverpool, Merseyside",
+    "incident_cause": "side impact collision",
+    "incident_time": "08:23",
+    "vehicle_type": "motorcycle",
+    "vehicle_year": 2016,
+    "vehicle_mileage": 96914,
+    "claimant_age": 71,
+    "years_as_customer": 23,
+    "previous_claims": 4,
+    "clean_driving_record": true,
+    "injuries": {
+      "severity": "no injury",
+      "number_injured": 0,
+      "hospitalization_required": false,
+      "medical_treatment_cost": 0
+    },
+    "damage": {
+      "vehicle_damage": [
+        "mechanical"
+      ],
+      "estimated_repair_cost": 1831.7678585190533,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "high",
+      "fraud_indicators_found": [
+        "injuries inconsistent with damage",
+        "multiple recent claims",
+        "delayed claim reporting"
+      ],
+      "confidence_score": 0.799,
+      "recommendation": "DENY"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-69584",
+    "policy_number": "POL9809753160",
+    "incident_date": "2026-01-09",
+    "claim_amount": 7170.57,
+    "claim_status": "pending",
+    "incident_location": "Manchester, Greater Manchester",
+    "incident_cause": "weather-related incident",
+    "incident_time": "08:20",
+    "vehicle_type": "hatchback",
+    "vehicle_year": 2011,
+    "vehicle_mileage": 54947,
+    "claimant_age": 36,
+    "years_as_customer": 26,
+    "previous_claims": 2,
+    "clean_driving_record": false,
+    "injuries": {
+      "severity": "critical injury",
+      "number_injured": 0,
+      "hospitalization_required": true,
+      "medical_treatment_cost": 2670.5398879401127
+    },
+    "damage": {
+      "vehicle_damage": [
+        "bumper",
+        "mechanical",
+        "windscreen",
+        "interior"
+      ],
+      "estimated_repair_cost": 11504.481130682845,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "low",
+      "fraud_indicators_found": [],
+      "confidence_score": 0.95,
+      "recommendation": "APPROVE"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-27800",
+    "policy_number": "POL4309872108",
+    "incident_date": "2026-02-17",
+    "claim_amount": 8439.29,
+    "claim_status": "pending",
+    "incident_location": "London, Greater London",
+    "incident_cause": "mechanical failure",
+    "incident_time": "20:58",
+    "vehicle_type": "van",
+    "vehicle_year": 2017,
+    "vehicle_mileage": 18363,
+    "claimant_age": 75,
+    "years_as_customer": 5,
+    "previous_claims": 5,
+    "clean_driving_record": false,
+    "injuries": {
+      "severity": "no injury",
+      "number_injured": 0,
+      "hospitalization_required": false,
+      "medical_treatment_cost": 0
+    },
+    "damage": {
+      "vehicle_damage": [
+        "mechanical",
+        "frame",
+        "interior"
+      ],
+      "estimated_repair_cost": 23662.74549354145,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "low",
+      "fraud_indicators_found": [],
+      "confidence_score": 0.95,
+      "recommendation": "APPROVE"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-92432",
+    "policy_number": "POL7568906915",
+    "incident_date": "2025-12-11",
+    "claim_amount": 3688.44,
+    "claim_status": "approved",
+    "incident_location": "Liverpool, Merseyside",
+    "incident_cause": "front-end collision",
+    "incident_time": "10:13",
+    "vehicle_type": "hatchback",
+    "vehicle_year": 2011,
+    "vehicle_mileage": 137950,
+    "claimant_age": 21,
+    "years_as_customer": 14,
+    "previous_claims": 0,
+    "clean_driving_record": true,
+    "injuries": {
+      "severity": "minor injury",
+      "number_injured": 0,
+      "hospitalization_required": false,
+      "medical_treatment_cost": 2725.5438823651825
+    },
+    "damage": {
+      "vehicle_damage": [
+        "bodywork",
+        "windscreen"
+      ],
+      "estimated_repair_cost": 4410.05908087243,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "high",
+      "fraud_indicators_found": [
+        "missing supporting documentation",
+        "multiple recent claims"
+      ],
+      "confidence_score": 0.824,
+      "recommendation": "DENY"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-91751",
+    "policy_number": "POL6029165325",
+    "incident_date": "2026-02-13",
+    "claim_amount": 7217.25,
+    "claim_status": "approved",
+    "incident_location": "Glasgow, Scotland",
+    "incident_cause": "rear-end collision",
+    "incident_time": "17:16",
+    "vehicle_type": "sedan",
+    "vehicle_year": 2016,
+    "vehicle_mileage": 96004,
+    "claimant_age": 76,
+    "years_as_customer": 5,
+    "previous_claims": 2,
+    "clean_driving_record": false,
+    "injuries": {
+      "severity": "moderate injury",
+      "number_injured": 1,
+      "hospitalization_required": false,
+      "medical_treatment_cost": 20.869796832949095
+    },
+    "damage": {
+      "vehicle_damage": [
+        "bodywork"
+      ],
+      "estimated_repair_cost": 25675.706393613957,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "high",
+      "fraud_indicators_found": [
+        "injuries inconsistent with damage",
+        "inconsistent medical records",
+        "delayed claim reporting"
+      ],
+      "confidence_score": 0.779,
+      "recommendation": "DENY"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-49252",
+    "policy_number": "POL4796412575",
+    "incident_date": "2026-02-17",
+    "claim_amount": 9988.21,
+    "claim_status": "pending",
+    "incident_location": "Edinburgh, Scotland",
+    "incident_cause": "driver error",
+    "incident_time": "05:48",
+    "vehicle_type": "sedan",
+    "vehicle_year": 2024,
+    "vehicle_mileage": 136594,
+    "claimant_age": 40,
+    "years_as_customer": 28,
+    "previous_claims": 1,
+    "clean_driving_record": true,
+    "injuries": {
+      "severity": "moderate injury",
+      "number_injured": 3,
+      "hospitalization_required": false,
+      "medical_treatment_cost": 1396.2739447645095
+    },
+    "damage": {
+      "vehicle_damage": [
+        "bumper",
+        "windscreen",
+        "interior",
+        "bodywork"
+      ],
+      "estimated_repair_cost": 7529.173181592573,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "high",
+      "fraud_indicators_found": [
+        "missing supporting documentation",
+        "multiple recent claims"
+      ],
+      "confidence_score": 0.767,
+      "recommendation": "DENY"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-25329",
+    "policy_number": "POL9214969616",
+    "incident_date": "2026-01-14",
+    "claim_amount": 35310.94,
+    "claim_status": "rejected",
+    "incident_location": "Glasgow, Scotland",
+    "incident_cause": "weather-related incident",
+    "incident_time": "08:19",
+    "vehicle_type": "van",
+    "vehicle_year": 2015,
+    "vehicle_mileage": 43383,
+    "claimant_age": 75,
+    "years_as_customer": 30,
+    "previous_claims": 1,
+    "clean_driving_record": true,
+    "injuries": {
+      "severity": "critical injury",
+      "number_injured": 2,
+      "hospitalization_required": true,
+      "medical_treatment_cost": 3631.035957969843
+    },
+    "damage": {
+      "vehicle_damage": [
+        "interior"
+      ],
+      "estimated_repair_cost": 17149.389593392818,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "high",
+      "fraud_indicators_found": [
+        "conflicting witness statements",
+        "missing supporting documentation"
+      ],
+      "confidence_score": 0.896,
+      "recommendation": "DENY"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-90794",
+    "policy_number": "POL6985481314",
+    "incident_date": "2026-02-07",
+    "claim_amount": 8134.85,
+    "claim_status": "under_review",
+    "incident_location": "Sheffield, South Yorkshire",
+    "incident_cause": "side impact collision",
+    "incident_time": "09:49",
+    "vehicle_type": "coupe",
+    "vehicle_year": 2014,
+    "vehicle_mileage": 120723,
+    "claimant_age": 72,
+    "years_as_customer": 1,
+    "previous_claims": 0,
+    "clean_driving_record": false,
+    "injuries": {
+      "severity": "no injury",
+      "number_injured": 0,
+      "hospitalization_required": false,
+      "medical_treatment_cost": 0
+    },
+    "damage": {
+      "vehicle_damage": [
+        "bodywork",
+        "windscreen",
+        "frame"
+      ],
+      "estimated_repair_cost": 13134.393091919757,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "high",
+      "fraud_indicators_found": [
+        "delayed claim reporting",
+        "conflicting witness statements",
+        "inconsistent medical records"
+      ],
+      "confidence_score": 0.804,
+      "recommendation": "DENY"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-62743",
+    "policy_number": "POL6758004381",
+    "incident_date": "2025-12-03",
+    "claim_amount": 6990.19,
+    "claim_status": "rejected",
+    "incident_location": "Edinburgh, Scotland",
+    "incident_cause": "animal strike",
+    "incident_time": "16:56",
+    "vehicle_type": "hatchback",
+    "vehicle_year": 2024,
+    "vehicle_mileage": 79917,
+    "claimant_age": 53,
+    "years_as_customer": 25,
+    "previous_claims": 0,
+    "clean_driving_record": true,
+    "injuries": {
+      "severity": "minor injury",
+      "number_injured": 1,
+      "hospitalization_required": false,
+      "medical_treatment_cost": 4309.221723282301
+    },
+    "damage": {
+      "vehicle_damage": [
+        "windscreen",
+        "interior"
+      ],
+      "estimated_repair_cost": 28077.200927324106,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "high",
+      "fraud_indicators_found": [
+        "multiple recent claims",
+        "delayed claim reporting",
+        "conflicting witness statements"
+      ],
+      "confidence_score": 0.764,
+      "recommendation": "DENY"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-38295",
+    "policy_number": "POL7390993171",
+    "incident_date": "2026-02-08",
+    "claim_amount": 9796.9,
+    "claim_status": "approved",
+    "incident_location": "Glasgow, Scotland",
+    "incident_cause": "animal strike",
+    "incident_time": "07:36",
+    "vehicle_type": "hatchback",
+    "vehicle_year": 2016,
+    "vehicle_mileage": 81049,
+    "claimant_age": 36,
+    "years_as_customer": 9,
+    "previous_claims": 2,
+    "clean_driving_record": true,
+    "injuries": {
+      "severity": "minor injury",
+      "number_injured": 2,
+      "hospitalization_required": false,
+      "medical_treatment_cost": 2152.7851436425076
+    },
+    "damage": {
+      "vehicle_damage": [
+        "mechanical",
+        "windscreen",
+        "bumper"
+      ],
+      "estimated_repair_cost": 6095.395564236665,
+      "vehicle_total_loss": true
+    },
+    "fraud_assessment": {
+      "risk_level": "high",
+      "fraud_indicators_found": [
+        "multiple recent claims",
+        "missing supporting documentation",
+        "conflicting witness statements"
+      ],
+      "confidence_score": 0.826,
+      "recommendation": "DENY"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-30310",
+    "policy_number": "POL9794399117",
+    "incident_date": "2025-12-26",
+    "claim_amount": 9281.41,
+    "claim_status": "rejected",
+    "incident_location": "Glasgow, Scotland",
+    "incident_cause": "weather-related incident",
+    "incident_time": "19:23",
+    "vehicle_type": "truck",
+    "vehicle_year": 2020,
+    "vehicle_mileage": 25371,
+    "claimant_age": 71,
+    "years_as_customer": 25,
+    "previous_claims": 4,
+    "clean_driving_record": true,
+    "injuries": {
+      "severity": "moderate injury",
+      "number_injured": 0,
+      "hospitalization_required": false,
+      "medical_treatment_cost": 1657.3221490619394
+    },
+    "damage": {
+      "vehicle_damage": [
+        "bumper",
+        "bodywork",
+        "interior"
+      ],
+      "estimated_repair_cost": 11490.302390023358,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "medium",
+      "fraud_indicators_found": [
+        "conflicting witness statements"
+      ],
+      "confidence_score": 0.7,
+      "recommendation": "REVIEW"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-16710",
+    "policy_number": "POL4731399226",
+    "incident_date": "2025-12-08",
+    "claim_amount": 3819.82,
+    "claim_status": "under_review",
+    "incident_location": "Edinburgh, Scotland",
+    "incident_cause": "front-end collision",
+    "incident_time": "16:01",
+    "vehicle_type": "truck",
+    "vehicle_year": 2017,
+    "vehicle_mileage": 105328,
+    "claimant_age": 68,
+    "years_as_customer": 2,
+    "previous_claims": 2,
+    "clean_driving_record": true,
+    "injuries": {
+      "severity": "minor injury",
+      "number_injured": 2,
+      "hospitalization_required": false,
+      "medical_treatment_cost": 1671.5454956181636
+    },
+    "damage": {
+      "vehicle_damage": [
+        "interior"
+      ],
+      "estimated_repair_cost": 18532.346778120864,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "high",
+      "fraud_indicators_found": [
+        "conflicting witness statements",
+        "missing supporting documentation"
+      ],
+      "confidence_score": 0.914,
+      "recommendation": "DENY"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-58996",
+    "policy_number": "POL7248171042",
+    "incident_date": "2025-12-27",
+    "claim_amount": 5079.31,
+    "claim_status": "pending",
+    "incident_location": "Glasgow, Scotland",
+    "incident_cause": "driver error",
+    "incident_time": "11:23",
+    "vehicle_type": "truck",
+    "vehicle_year": 2020,
+    "vehicle_mileage": 126099,
+    "claimant_age": 37,
+    "years_as_customer": 9,
+    "previous_claims": 0,
+    "clean_driving_record": false,
+    "injuries": {
+      "severity": "moderate injury",
+      "number_injured": 2,
+      "hospitalization_required": false,
+      "medical_treatment_cost": 5.2086976515275385
+    },
+    "damage": {
+      "vehicle_damage": [
+        "bumper",
+        "interior"
+      ],
+      "estimated_repair_cost": 10145.432443730086,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "low",
+      "fraud_indicators_found": [],
+      "confidence_score": 0.95,
+      "recommendation": "APPROVE"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-59625",
+    "policy_number": "POL6996351044",
+    "incident_date": "2026-01-03",
+    "claim_amount": 6196.37,
+    "claim_status": "approved",
+    "incident_location": "Bristol, Somerset",
+    "incident_cause": "hit-and-run",
+    "incident_time": "12:31",
+    "vehicle_type": "truck",
+    "vehicle_year": 2010,
+    "vehicle_mileage": 103218,
+    "claimant_age": 20,
+    "years_as_customer": 5,
+    "previous_claims": 4,
+    "clean_driving_record": true,
+    "injuries": {
+      "severity": "severe injury",
+      "number_injured": 3,
+      "hospitalization_required": true,
+      "medical_treatment_cost": 3315.151883924687
+    },
+    "damage": {
+      "vehicle_damage": [
+        "mechanical"
+      ],
+      "estimated_repair_cost": 26368.9083260784,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "high",
+      "fraud_indicators_found": [
+        "multiple recent claims",
+        "injuries inconsistent with damage",
+        "delayed claim reporting"
+      ],
+      "confidence_score": 0.862,
+      "recommendation": "DENY"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-69951",
+    "policy_number": "POL8829905909",
+    "incident_date": "2025-11-24",
+    "claim_amount": 32492.7,
+    "claim_status": "rejected",
+    "incident_location": "Manchester, Greater Manchester",
+    "incident_cause": "hit-and-run",
+    "incident_time": "00:28",
+    "vehicle_type": "truck",
+    "vehicle_year": 2018,
+    "vehicle_mileage": 83905,
+    "claimant_age": 36,
+    "years_as_customer": 10,
+    "previous_claims": 3,
+    "clean_driving_record": true,
+    "injuries": {
+      "severity": "critical injury",
+      "number_injured": 0,
+      "hospitalization_required": true,
+      "medical_treatment_cost": 228.57518066812023
+    },
+    "damage": {
+      "vehicle_damage": [
+        "bodywork"
+      ],
+      "estimated_repair_cost": 16209.949989675426,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "medium",
+      "fraud_indicators_found": [
+        "delayed claim reporting"
+      ],
+      "confidence_score": 0.7,
+      "recommendation": "REVIEW"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-23312",
+    "policy_number": "POL5040438430",
+    "incident_date": "2025-12-08",
+    "claim_amount": 9437.74,
+    "claim_status": "approved",
+    "incident_location": "Sheffield, South Yorkshire",
+    "incident_cause": "parking lot incident",
+    "incident_time": "13:32",
+    "vehicle_type": "truck",
+    "vehicle_year": 2012,
+    "vehicle_mileage": 88324,
+    "claimant_age": 35,
+    "years_as_customer": 9,
+    "previous_claims": 2,
+    "clean_driving_record": true,
+    "injuries": {
+      "severity": "minor injury",
+      "number_injured": 0,
+      "hospitalization_required": false,
+      "medical_treatment_cost": 1963.672784801369
+    },
+    "damage": {
+      "vehicle_damage": [
+        "windscreen",
+        "frame",
+        "interior",
+        "bumper"
+      ],
+      "estimated_repair_cost": 15452.4730666413,
+      "vehicle_total_loss": true
+    },
+    "fraud_assessment": {
+      "risk_level": "low",
+      "fraud_indicators_found": [],
+      "confidence_score": 0.95,
+      "recommendation": "APPROVE"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-63711",
+    "policy_number": "POL1129343206",
+    "incident_date": "2026-02-14",
+    "claim_amount": 9058.28,
+    "claim_status": "approved",
+    "incident_location": "Liverpool, Merseyside",
+    "incident_cause": "animal strike",
+    "incident_time": "14:47",
+    "vehicle_type": "truck",
+    "vehicle_year": 2019,
+    "vehicle_mileage": 56003,
+    "claimant_age": 40,
+    "years_as_customer": 24,
+    "previous_claims": 2,
+    "clean_driving_record": true,
+    "injuries": {
+      "severity": "critical injury",
+      "number_injured": 1,
+      "hospitalization_required": true,
+      "medical_treatment_cost": 3359.0123440412267
+    },
+    "damage": {
+      "vehicle_damage": [
+        "frame",
+        "interior"
+      ],
+      "estimated_repair_cost": 2417.7609745904083,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "medium",
+      "fraud_indicators_found": [
+        "conflicting witness statements"
+      ],
+      "confidence_score": 0.7,
+      "recommendation": "REVIEW"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-19045",
+    "policy_number": "POL2516568937",
+    "incident_date": "2026-02-07",
+    "claim_amount": 48955.07,
+    "claim_status": "under_review",
+    "incident_location": "Newcastle, Tyne and Wear",
+    "incident_cause": "hit-and-run",
+    "incident_time": "23:29",
+    "vehicle_type": "motorcycle",
+    "vehicle_year": 2011,
+    "vehicle_mileage": 39754,
+    "claimant_age": 24,
+    "years_as_customer": 30,
+    "previous_claims": 1,
+    "clean_driving_record": true,
+    "injuries": {
+      "severity": "severe injury",
+      "number_injured": 0,
+      "hospitalization_required": true,
+      "medical_treatment_cost": 3784.951334277199
+    },
+    "damage": {
+      "vehicle_damage": [
+        "frame",
+        "interior"
+      ],
+      "estimated_repair_cost": 25043.648071677748,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "low",
+      "fraud_indicators_found": [],
+      "confidence_score": 0.95,
+      "recommendation": "APPROVE"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-50115",
+    "policy_number": "POL6783038855",
+    "incident_date": "2025-12-18",
+    "claim_amount": 15801.52,
+    "claim_status": "approved",
+    "incident_location": "London, Greater London",
+    "incident_cause": "single-vehicle accident",
+    "incident_time": "14:02",
+    "vehicle_type": "coupe",
+    "vehicle_year": 2014,
+    "vehicle_mileage": 106907,
+    "claimant_age": 48,
+    "years_as_customer": 1,
+    "previous_claims": 0,
+    "clean_driving_record": true,
+    "injuries": {
+      "severity": "critical injury",
+      "number_injured": 1,
+      "hospitalization_required": true,
+      "medical_treatment_cost": 251.70929967168908
+    },
+    "damage": {
+      "vehicle_damage": [
+        "windscreen"
+      ],
+      "estimated_repair_cost": 5183.495900395052,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "high",
+      "fraud_indicators_found": [
+        "injuries inconsistent with damage",
+        "multiple recent claims",
+        "inconsistent medical records"
+      ],
+      "confidence_score": 0.777,
+      "recommendation": "DENY"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-80344",
+    "policy_number": "POL3469112147",
+    "incident_date": "2026-01-14",
+    "claim_amount": 8876.7,
+    "claim_status": "pending",
+    "incident_location": "Newcastle, Tyne and Wear",
+    "incident_cause": "rear-end collision",
+    "incident_time": "15:04",
+    "vehicle_type": "van",
+    "vehicle_year": 2023,
+    "vehicle_mileage": 108709,
+    "claimant_age": 77,
+    "years_as_customer": 9,
+    "previous_claims": 1,
+    "clean_driving_record": false,
+    "injuries": {
+      "severity": "no injury",
+      "number_injured": 0,
+      "hospitalization_required": false,
+      "medical_treatment_cost": 0
+    },
+    "damage": {
+      "vehicle_damage": [
+        "frame",
+        "bodywork",
+        "bumper"
+      ],
+      "estimated_repair_cost": 11523.587570547643,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "low",
+      "fraud_indicators_found": [],
+      "confidence_score": 0.95,
+      "recommendation": "APPROVE"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-45162",
+    "policy_number": "POL9295459325",
+    "incident_date": "2026-01-22",
+    "claim_amount": 4298.31,
+    "claim_status": "pending",
+    "incident_location": "Birmingham, West Midlands",
+    "incident_cause": "hit-and-run",
+    "incident_time": "05:09",
+    "vehicle_type": "hatchback",
+    "vehicle_year": 2023,
+    "vehicle_mileage": 42518,
+    "claimant_age": 80,
+    "years_as_customer": 12,
+    "previous_claims": 2,
+    "clean_driving_record": false,
+    "injuries": {
+      "severity": "severe injury",
+      "number_injured": 3,
+      "hospitalization_required": true,
+      "medical_treatment_cost": 1186.6762986427775
+    },
+    "damage": {
+      "vehicle_damage": [
+        "frame",
+        "interior"
+      ],
+      "estimated_repair_cost": 9559.074570748831,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "medium",
+      "fraud_indicators_found": [
+        "delayed claim reporting"
+      ],
+      "confidence_score": 0.7,
+      "recommendation": "REVIEW"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-23272",
+    "policy_number": "POL6379670046",
+    "incident_date": "2026-01-27",
+    "claim_amount": 25766.48,
+    "claim_status": "approved",
+    "incident_location": "Liverpool, Merseyside",
+    "incident_cause": "single-vehicle accident",
+    "incident_time": "06:54",
+    "vehicle_type": "coupe",
+    "vehicle_year": 2022,
+    "vehicle_mileage": 112678,
+    "claimant_age": 65,
+    "years_as_customer": 16,
+    "previous_claims": 4,
+    "clean_driving_record": true,
+    "injuries": {
+      "severity": "minor injury",
+      "number_injured": 1,
+      "hospitalization_required": false,
+      "medical_treatment_cost": 2500.0175896267756
+    },
+    "damage": {
+      "vehicle_damage": [
+        "interior",
+        "windscreen"
+      ],
+      "estimated_repair_cost": 13219.315817603889,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "high",
+      "fraud_indicators_found": [
+        "injuries inconsistent with damage",
+        "missing supporting documentation"
+      ],
+      "confidence_score": 0.785,
+      "recommendation": "DENY"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-76372",
+    "policy_number": "POL4555352832",
+    "incident_date": "2026-01-23",
+    "claim_amount": 2528.1,
+    "claim_status": "rejected",
+    "incident_location": "Manchester, Greater Manchester",
+    "incident_cause": "single-vehicle accident",
+    "incident_time": "14:30",
+    "vehicle_type": "coupe",
+    "vehicle_year": 2019,
+    "vehicle_mileage": 146483,
+    "claimant_age": 79,
+    "years_as_customer": 11,
+    "previous_claims": 3,
+    "clean_driving_record": true,
+    "injuries": {
+      "severity": "minor injury",
+      "number_injured": 1,
+      "hospitalization_required": false,
+      "medical_treatment_cost": 3730.1546446465
+    },
+    "damage": {
+      "vehicle_damage": [
+        "frame",
+        "mechanical"
+      ],
+      "estimated_repair_cost": 17383.911404671315,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "low",
+      "fraud_indicators_found": [],
+      "confidence_score": 0.95,
+      "recommendation": "APPROVE"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-77711",
+    "policy_number": "POL4654182532",
+    "incident_date": "2025-12-03",
+    "claim_amount": 8155.77,
+    "claim_status": "pending",
+    "incident_location": "Sheffield, South Yorkshire",
+    "incident_cause": "parking lot incident",
+    "incident_time": "18:38",
+    "vehicle_type": "van",
+    "vehicle_year": 2014,
+    "vehicle_mileage": 141219,
+    "claimant_age": 80,
+    "years_as_customer": 17,
+    "previous_claims": 0,
+    "clean_driving_record": false,
+    "injuries": {
+      "severity": "no injury",
+      "number_injured": 0,
+      "hospitalization_required": false,
+      "medical_treatment_cost": 0
+    },
+    "damage": {
+      "vehicle_damage": [
+        "interior"
+      ],
+      "estimated_repair_cost": 13500.396080258173,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "low",
+      "fraud_indicators_found": [],
+      "confidence_score": 0.95,
+      "recommendation": "APPROVE"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-39344",
+    "policy_number": "POL1761054779",
+    "incident_date": "2025-12-18",
+    "claim_amount": 5742.75,
+    "claim_status": "pending",
+    "incident_location": "Manchester, Greater Manchester",
+    "incident_cause": "rear-end collision",
+    "incident_time": "08:51",
+    "vehicle_type": "truck",
+    "vehicle_year": 2020,
+    "vehicle_mileage": 133207,
+    "claimant_age": 79,
+    "years_as_customer": 25,
+    "previous_claims": 5,
+    "clean_driving_record": false,
+    "injuries": {
+      "severity": "severe injury",
+      "number_injured": 3,
+      "hospitalization_required": true,
+      "medical_treatment_cost": 1012.0182859924626
+    },
+    "damage": {
+      "vehicle_damage": [
+        "mechanical",
+        "bumper"
+      ],
+      "estimated_repair_cost": 16576.04022623432,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "medium",
+      "fraud_indicators_found": [
+        "delayed claim reporting"
+      ],
+      "confidence_score": 0.7,
+      "recommendation": "REVIEW"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-49441",
+    "policy_number": "POL1208845523",
+    "incident_date": "2025-12-03",
+    "claim_amount": 13221.02,
+    "claim_status": "under_review",
+    "incident_location": "Sheffield, South Yorkshire",
+    "incident_cause": "animal strike",
+    "incident_time": "07:09",
+    "vehicle_type": "van",
+    "vehicle_year": 2021,
+    "vehicle_mileage": 59655,
+    "claimant_age": 76,
+    "years_as_customer": 19,
+    "previous_claims": 1,
+    "clean_driving_record": false,
+    "injuries": {
+      "severity": "no injury",
+      "number_injured": 0,
+      "hospitalization_required": false,
+      "medical_treatment_cost": 0
+    },
+    "damage": {
+      "vehicle_damage": [
+        "mechanical",
+        "interior"
+      ],
+      "estimated_repair_cost": 9454.419838094418,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "medium",
+      "fraud_indicators_found": [
+        "delayed claim reporting"
+      ],
+      "confidence_score": 0.7,
+      "recommendation": "REVIEW"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-58362",
+    "policy_number": "POL3238643425",
+    "incident_date": "2025-12-24",
+    "claim_amount": 21456.37,
+    "claim_status": "pending",
+    "incident_location": "Liverpool, Merseyside",
+    "incident_cause": "single-vehicle accident",
+    "incident_time": "11:20",
+    "vehicle_type": "truck",
+    "vehicle_year": 2018,
+    "vehicle_mileage": 26540,
+    "claimant_age": 21,
+    "years_as_customer": 6,
+    "previous_claims": 4,
+    "clean_driving_record": false,
+    "injuries": {
+      "severity": "critical injury",
+      "number_injured": 0,
+      "hospitalization_required": true,
+      "medical_treatment_cost": 3762.105269380024
+    },
+    "damage": {
+      "vehicle_damage": [
+        "interior",
+        "bodywork",
+        "mechanical",
+        "windscreen"
+      ],
+      "estimated_repair_cost": 5075.630975816337,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "low",
+      "fraud_indicators_found": [],
+      "confidence_score": 0.95,
+      "recommendation": "APPROVE"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-20599",
+    "policy_number": "POL5178159808",
+    "incident_date": "2026-02-06",
+    "claim_amount": 3530.47,
+    "claim_status": "approved",
+    "incident_location": "Bristol, Somerset",
+    "incident_cause": "mechanical failure",
+    "incident_time": "22:35",
+    "vehicle_type": "motorcycle",
+    "vehicle_year": 2018,
+    "vehicle_mileage": 139190,
+    "claimant_age": 30,
+    "years_as_customer": 6,
+    "previous_claims": 3,
+    "clean_driving_record": true,
+    "injuries": {
+      "severity": "minor injury",
+      "number_injured": 1,
+      "hospitalization_required": false,
+      "medical_treatment_cost": 4123.270998378385
+    },
+    "damage": {
+      "vehicle_damage": [
+        "mechanical",
+        "bodywork",
+        "bumper",
+        "interior"
+      ],
+      "estimated_repair_cost": 19096.79174939754,
+      "vehicle_total_loss": true
+    },
+    "fraud_assessment": {
+      "risk_level": "low",
+      "fraud_indicators_found": [],
+      "confidence_score": 0.95,
+      "recommendation": "APPROVE"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-97653",
+    "policy_number": "POL8262614997",
+    "incident_date": "2025-12-12",
+    "claim_amount": 8201.87,
+    "claim_status": "pending",
+    "incident_location": "Bristol, Somerset",
+    "incident_cause": "animal strike",
+    "incident_time": "07:57",
+    "vehicle_type": "motorcycle",
+    "vehicle_year": 2015,
+    "vehicle_mileage": 137152,
+    "claimant_age": 45,
+    "years_as_customer": 1,
+    "previous_claims": 2,
+    "clean_driving_record": true,
+    "injuries": {
+      "severity": "minor injury",
+      "number_injured": 1,
+      "hospitalization_required": false,
+      "medical_treatment_cost": 1684.654838446006
+    },
+    "damage": {
+      "vehicle_damage": [
+        "windscreen",
+        "bumper",
+        "frame"
+      ],
+      "estimated_repair_cost": 9712.947464528575,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "low",
+      "fraud_indicators_found": [],
+      "confidence_score": 0.95,
+      "recommendation": "APPROVE"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-39158",
+    "policy_number": "POL2970852983",
+    "incident_date": "2026-02-16",
+    "claim_amount": 8543.93,
+    "claim_status": "pending",
+    "incident_location": "Sheffield, South Yorkshire",
+    "incident_cause": "side impact collision",
+    "incident_time": "05:52",
+    "vehicle_type": "van",
+    "vehicle_year": 2018,
+    "vehicle_mileage": 20549,
+    "claimant_age": 57,
+    "years_as_customer": 20,
+    "previous_claims": 2,
+    "clean_driving_record": true,
+    "injuries": {
+      "severity": "severe injury",
+      "number_injured": 1,
+      "hospitalization_required": true,
+      "medical_treatment_cost": 3682.352639766411
+    },
+    "damage": {
+      "vehicle_damage": [
+        "windscreen",
+        "frame",
+        "interior",
+        "bodywork"
+      ],
+      "estimated_repair_cost": 25864.81888442281,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "high",
+      "fraud_indicators_found": [
+        "multiple recent claims",
+        "delayed claim reporting"
+      ],
+      "confidence_score": 0.94,
+      "recommendation": "DENY"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-61683",
+    "policy_number": "POL7919481196",
+    "incident_date": "2025-12-11",
+    "claim_amount": 3173.67,
+    "claim_status": "under_review",
+    "incident_location": "Sheffield, South Yorkshire",
+    "incident_cause": "mechanical failure",
+    "incident_time": "04:40",
+    "vehicle_type": "sedan",
+    "vehicle_year": 2014,
+    "vehicle_mileage": 26854,
+    "claimant_age": 65,
+    "years_as_customer": 5,
+    "previous_claims": 0,
+    "clean_driving_record": true,
+    "injuries": {
+      "severity": "severe injury",
+      "number_injured": 1,
+      "hospitalization_required": true,
+      "medical_treatment_cost": 1171.28065913095
+    },
+    "damage": {
+      "vehicle_damage": [
+        "windscreen",
+        "frame"
+      ],
+      "estimated_repair_cost": 5896.699797040728,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "high",
+      "fraud_indicators_found": [
+        "missing supporting documentation",
+        "injuries inconsistent with damage",
+        "conflicting witness statements"
+      ],
+      "confidence_score": 0.914,
+      "recommendation": "DENY"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-48698",
+    "policy_number": "POL1852465631",
+    "incident_date": "2026-02-05",
+    "claim_amount": 4261.58,
+    "claim_status": "approved",
+    "incident_location": "Birmingham, West Midlands",
+    "incident_cause": "weather-related incident",
+    "incident_time": "14:34",
+    "vehicle_type": "coupe",
+    "vehicle_year": 2013,
+    "vehicle_mileage": 106617,
+    "claimant_age": 63,
+    "years_as_customer": 8,
+    "previous_claims": 3,
+    "clean_driving_record": false,
+    "injuries": {
+      "severity": "severe injury",
+      "number_injured": 0,
+      "hospitalization_required": true,
+      "medical_treatment_cost": 236.4495839072589
+    },
+    "damage": {
+      "vehicle_damage": [
+        "bodywork",
+        "interior",
+        "bumper",
+        "frame"
+      ],
+      "estimated_repair_cost": 22641.254577307038,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "high",
+      "fraud_indicators_found": [
+        "conflicting witness statements",
+        "missing supporting documentation",
+        "delayed claim reporting"
+      ],
+      "confidence_score": 0.848,
+      "recommendation": "DENY"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-14059",
+    "policy_number": "POL7574440770",
+    "incident_date": "2025-11-22",
+    "claim_amount": 9091.87,
+    "claim_status": "under_review",
+    "incident_location": "Newcastle, Tyne and Wear",
+    "incident_cause": "mechanical failure",
+    "incident_time": "18:43",
+    "vehicle_type": "hatchback",
+    "vehicle_year": 2013,
+    "vehicle_mileage": 79159,
+    "claimant_age": 60,
+    "years_as_customer": 25,
+    "previous_claims": 4,
+    "clean_driving_record": true,
+    "injuries": {
+      "severity": "critical injury",
+      "number_injured": 2,
+      "hospitalization_required": true,
+      "medical_treatment_cost": 57.310506381179074
+    },
+    "damage": {
+      "vehicle_damage": [
+        "bodywork"
+      ],
+      "estimated_repair_cost": 25316.49195532645,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "medium",
+      "fraud_indicators_found": [
+        "delayed claim reporting"
+      ],
+      "confidence_score": 0.7,
+      "recommendation": "REVIEW"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-38537",
+    "policy_number": "POL9361695189",
+    "incident_date": "2025-11-29",
+    "claim_amount": 5162.44,
+    "claim_status": "under_review",
+    "incident_location": "Newcastle, Tyne and Wear",
+    "incident_cause": "rear-end collision",
+    "incident_time": "22:18",
+    "vehicle_type": "sedan",
+    "vehicle_year": 2022,
+    "vehicle_mileage": 146918,
+    "claimant_age": 28,
+    "years_as_customer": 28,
+    "previous_claims": 5,
+    "clean_driving_record": true,
+    "injuries": {
+      "severity": "moderate injury",
+      "number_injured": 2,
+      "hospitalization_required": false,
+      "medical_treatment_cost": 3548.820181297995
+    },
+    "damage": {
+      "vehicle_damage": [
+        "interior",
+        "frame"
+      ],
+      "estimated_repair_cost": 16612.745546525235,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "high",
+      "fraud_indicators_found": [
+        "delayed claim reporting",
+        "conflicting witness statements",
+        "missing supporting documentation"
+      ],
+      "confidence_score": 0.856,
+      "recommendation": "DENY"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-96487",
+    "policy_number": "POL4688225159",
+    "incident_date": "2025-11-22",
+    "claim_amount": 3248.28,
+    "claim_status": "pending",
+    "incident_location": "Glasgow, Scotland",
+    "incident_cause": "parking lot incident",
+    "incident_time": "12:53",
+    "vehicle_type": "hatchback",
+    "vehicle_year": 2019,
+    "vehicle_mileage": 109822,
+    "claimant_age": 29,
+    "years_as_customer": 25,
+    "previous_claims": 1,
+    "clean_driving_record": true,
+    "injuries": {
+      "severity": "critical injury",
+      "number_injured": 2,
+      "hospitalization_required": true,
+      "medical_treatment_cost": 4437.841798342275
+    },
+    "damage": {
+      "vehicle_damage": [
+        "bodywork",
+        "bumper",
+        "frame",
+        "interior"
+      ],
+      "estimated_repair_cost": 13096.03411831924,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "medium",
+      "fraud_indicators_found": [
+        "injuries inconsistent with damage"
+      ],
+      "confidence_score": 0.7,
+      "recommendation": "REVIEW"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-21093",
+    "policy_number": "POL1073887995",
+    "incident_date": "2026-01-23",
+    "claim_amount": 6272.34,
+    "claim_status": "under_review",
+    "incident_location": "London, Greater London",
+    "incident_cause": "animal strike",
+    "incident_time": "17:34",
+    "vehicle_type": "coupe",
+    "vehicle_year": 2023,
+    "vehicle_mileage": 32200,
+    "claimant_age": 26,
+    "years_as_customer": 28,
+    "previous_claims": 2,
+    "clean_driving_record": true,
+    "injuries": {
+      "severity": "severe injury",
+      "number_injured": 0,
+      "hospitalization_required": true,
+      "medical_treatment_cost": 4104.899346936963
+    },
+    "damage": {
+      "vehicle_damage": [
+        "bodywork"
+      ],
+      "estimated_repair_cost": 8546.990546754118,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "medium",
+      "fraud_indicators_found": [
+        "injuries inconsistent with damage"
+      ],
+      "confidence_score": 0.7,
+      "recommendation": "REVIEW"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-13767",
+    "policy_number": "POL1114565717",
+    "incident_date": "2026-01-22",
+    "claim_amount": 39436.9,
+    "claim_status": "under_review",
+    "incident_location": "Manchester, Greater Manchester",
+    "incident_cause": "side impact collision",
+    "incident_time": "18:07",
+    "vehicle_type": "hatchback",
+    "vehicle_year": 2023,
+    "vehicle_mileage": 126676,
+    "claimant_age": 41,
+    "years_as_customer": 9,
+    "previous_claims": 4,
+    "clean_driving_record": true,
+    "injuries": {
+      "severity": "severe injury",
+      "number_injured": 2,
+      "hospitalization_required": true,
+      "medical_treatment_cost": 3855.0785108061013
+    },
+    "damage": {
+      "vehicle_damage": [
+        "bumper",
+        "windscreen",
+        "frame"
+      ],
+      "estimated_repair_cost": 15065.71452243389,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "high",
+      "fraud_indicators_found": [
+        "inconsistent medical records",
+        "injuries inconsistent with damage",
+        "multiple recent claims"
+      ],
+      "confidence_score": 0.826,
+      "recommendation": "DENY"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-19091",
+    "policy_number": "POL5640281187",
+    "incident_date": "2025-12-03",
+    "claim_amount": 5825.31,
+    "claim_status": "pending",
+    "incident_location": "Glasgow, Scotland",
+    "incident_cause": "parking lot incident",
+    "incident_time": "23:36",
+    "vehicle_type": "truck",
+    "vehicle_year": 2013,
+    "vehicle_mileage": 5883,
+    "claimant_age": 71,
+    "years_as_customer": 24,
+    "previous_claims": 2,
+    "clean_driving_record": false,
+    "injuries": {
+      "severity": "severe injury",
+      "number_injured": 2,
+      "hospitalization_required": true,
+      "medical_treatment_cost": 286.70476794508073
+    },
+    "damage": {
+      "vehicle_damage": [
+        "bumper",
+        "interior",
+        "mechanical",
+        "windscreen"
+      ],
+      "estimated_repair_cost": 7170.710722177432,
+      "vehicle_total_loss": true
+    },
+    "fraud_assessment": {
+      "risk_level": "medium",
+      "fraud_indicators_found": [
+        "delayed claim reporting"
+      ],
+      "confidence_score": 0.7,
+      "recommendation": "REVIEW"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-37588",
+    "policy_number": "POL3613764697",
+    "incident_date": "2025-12-18",
+    "claim_amount": 5495.2,
+    "claim_status": "pending",
+    "incident_location": "Manchester, Greater Manchester",
+    "incident_cause": "side impact collision",
+    "incident_time": "15:54",
+    "vehicle_type": "hatchback",
+    "vehicle_year": 2024,
+    "vehicle_mileage": 61701,
+    "claimant_age": 32,
+    "years_as_customer": 3,
+    "previous_claims": 2,
+    "clean_driving_record": true,
+    "injuries": {
+      "severity": "severe injury",
+      "number_injured": 3,
+      "hospitalization_required": true,
+      "medical_treatment_cost": 1312.834667413485
+    },
+    "damage": {
+      "vehicle_damage": [
+        "bodywork",
+        "interior",
+        "mechanical"
+      ],
+      "estimated_repair_cost": 6930.752195667221,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "medium",
+      "fraud_indicators_found": [
+        "inconsistent medical records"
+      ],
+      "confidence_score": 0.7,
+      "recommendation": "REVIEW"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-87958",
+    "policy_number": "POL5720255100",
+    "incident_date": "2026-01-23",
+    "claim_amount": 9188.03,
+    "claim_status": "approved",
+    "incident_location": "Liverpool, Merseyside",
+    "incident_cause": "single-vehicle accident",
+    "incident_time": "23:39",
+    "vehicle_type": "hatchback",
+    "vehicle_year": 2011,
+    "vehicle_mileage": 57241,
+    "claimant_age": 63,
+    "years_as_customer": 28,
+    "previous_claims": 2,
+    "clean_driving_record": true,
+    "injuries": {
+      "severity": "moderate injury",
+      "number_injured": 1,
+      "hospitalization_required": false,
+      "medical_treatment_cost": 3236.930780498461
+    },
+    "damage": {
+      "vehicle_damage": [
+        "windscreen",
+        "mechanical",
+        "interior",
+        "bumper"
+      ],
+      "estimated_repair_cost": 18371.352458560283,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "low",
+      "fraud_indicators_found": [],
+      "confidence_score": 0.95,
+      "recommendation": "APPROVE"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-43749",
+    "policy_number": "POL6782883876",
+    "incident_date": "2026-02-07",
+    "claim_amount": 2962.29,
+    "claim_status": "rejected",
+    "incident_location": "Edinburgh, Scotland",
+    "incident_cause": "weather-related incident",
+    "incident_time": "19:23",
+    "vehicle_type": "coupe",
+    "vehicle_year": 2020,
+    "vehicle_mileage": 20651,
+    "claimant_age": 21,
+    "years_as_customer": 25,
+    "previous_claims": 5,
+    "clean_driving_record": true,
+    "injuries": {
+      "severity": "minor injury",
+      "number_injured": 3,
+      "hospitalization_required": false,
+      "medical_treatment_cost": 1016.221179157642
+    },
+    "damage": {
+      "vehicle_damage": [
+        "bodywork",
+        "interior"
+      ],
+      "estimated_repair_cost": 23456.47320508953,
+      "vehicle_total_loss": true
+    },
+    "fraud_assessment": {
+      "risk_level": "low",
+      "fraud_indicators_found": [],
+      "confidence_score": 0.95,
+      "recommendation": "APPROVE"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-77831",
+    "policy_number": "POL4225520856",
+    "incident_date": "2026-01-05",
+    "claim_amount": 7121.75,
+    "claim_status": "pending",
+    "incident_location": "Newcastle, Tyne and Wear",
+    "incident_cause": "hit-and-run",
+    "incident_time": "03:49",
+    "vehicle_type": "coupe",
+    "vehicle_year": 2013,
+    "vehicle_mileage": 18268,
+    "claimant_age": 47,
+    "years_as_customer": 26,
+    "previous_claims": 4,
+    "clean_driving_record": true,
+    "injuries": {
+      "severity": "severe injury",
+      "number_injured": 0,
+      "hospitalization_required": true,
+      "medical_treatment_cost": 1999.555189723653
+    },
+    "damage": {
+      "vehicle_damage": [
+        "bodywork",
+        "windscreen",
+        "frame"
+      ],
+      "estimated_repair_cost": 22582.470365230984,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "medium",
+      "fraud_indicators_found": [
+        "inconsistent medical records"
+      ],
+      "confidence_score": 0.7,
+      "recommendation": "REVIEW"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-94550",
+    "policy_number": "POL3318412790",
+    "incident_date": "2026-02-09",
+    "claim_amount": 9546.77,
+    "claim_status": "pending",
+    "incident_location": "Liverpool, Merseyside",
+    "incident_cause": "rear-end collision",
+    "incident_time": "01:28",
+    "vehicle_type": "truck",
+    "vehicle_year": 2013,
+    "vehicle_mileage": 91850,
+    "claimant_age": 63,
+    "years_as_customer": 22,
+    "previous_claims": 3,
+    "clean_driving_record": true,
+    "injuries": {
+      "severity": "critical injury",
+      "number_injured": 2,
+      "hospitalization_required": true,
+      "medical_treatment_cost": 1845.7103190726682
+    },
+    "damage": {
+      "vehicle_damage": [
+        "interior"
+      ],
+      "estimated_repair_cost": 29756.204996354754,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "high",
+      "fraud_indicators_found": [
+        "multiple recent claims",
+        "inconsistent medical records",
+        "injuries inconsistent with damage"
+      ],
+      "confidence_score": 0.843,
+      "recommendation": "DENY"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-37289",
+    "policy_number": "POL1127085129",
+    "incident_date": "2025-12-13",
+    "claim_amount": 5319.65,
+    "claim_status": "rejected",
+    "incident_location": "Glasgow, Scotland",
+    "incident_cause": "single-vehicle accident",
+    "incident_time": "14:07",
+    "vehicle_type": "hatchback",
+    "vehicle_year": 2013,
+    "vehicle_mileage": 17291,
+    "claimant_age": 34,
+    "years_as_customer": 23,
+    "previous_claims": 2,
+    "clean_driving_record": true,
+    "injuries": {
+      "severity": "severe injury",
+      "number_injured": 1,
+      "hospitalization_required": true,
+      "medical_treatment_cost": 414.7622718672145
+    },
+    "damage": {
+      "vehicle_damage": [
+        "bumper",
+        "bodywork",
+        "mechanical",
+        "windscreen"
+      ],
+      "estimated_repair_cost": 4601.612043125046,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "high",
+      "fraud_indicators_found": [
+        "inconsistent medical records",
+        "conflicting witness statements",
+        "delayed claim reporting"
+      ],
+      "confidence_score": 0.829,
+      "recommendation": "DENY"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-72195",
+    "policy_number": "POL4263039558",
+    "incident_date": "2026-02-03",
+    "claim_amount": 10041.4,
+    "claim_status": "approved",
+    "incident_location": "Bristol, Somerset",
+    "incident_cause": "side impact collision",
+    "incident_time": "11:51",
+    "vehicle_type": "motorcycle",
+    "vehicle_year": 2023,
+    "vehicle_mileage": 28379,
+    "claimant_age": 21,
+    "years_as_customer": 23,
+    "previous_claims": 0,
+    "clean_driving_record": false,
+    "injuries": {
+      "severity": "moderate injury",
+      "number_injured": 0,
+      "hospitalization_required": false,
+      "medical_treatment_cost": 239.82591731745217
+    },
+    "damage": {
+      "vehicle_damage": [
+        "frame",
+        "bumper",
+        "interior",
+        "mechanical"
+      ],
+      "estimated_repair_cost": 8967.583611452159,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "low",
+      "fraud_indicators_found": [],
+      "confidence_score": 0.95,
+      "recommendation": "APPROVE"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-87854",
+    "policy_number": "POL6815041964",
+    "incident_date": "2026-02-02",
+    "claim_amount": 3309.81,
+    "claim_status": "approved",
+    "incident_location": "Sheffield, South Yorkshire",
+    "incident_cause": "mechanical failure",
+    "incident_time": "03:30",
+    "vehicle_type": "van",
+    "vehicle_year": 2013,
+    "vehicle_mileage": 89895,
+    "claimant_age": 45,
+    "years_as_customer": 29,
+    "previous_claims": 3,
+    "clean_driving_record": true,
+    "injuries": {
+      "severity": "severe injury",
+      "number_injured": 1,
+      "hospitalization_required": true,
+      "medical_treatment_cost": 4022.7374087681537
+    },
+    "damage": {
+      "vehicle_damage": [
+        "frame",
+        "bodywork",
+        "bumper",
+        "interior"
+      ],
+      "estimated_repair_cost": 5193.696147606276,
+      "vehicle_total_loss": true
+    },
+    "fraud_assessment": {
+      "risk_level": "low",
+      "fraud_indicators_found": [],
+      "confidence_score": 0.95,
+      "recommendation": "APPROVE"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-25963",
+    "policy_number": "POL2317205314",
+    "incident_date": "2026-02-18",
+    "claim_amount": 44146.14,
+    "claim_status": "rejected",
+    "incident_location": "Glasgow, Scotland",
+    "incident_cause": "parking lot incident",
+    "incident_time": "10:25",
+    "vehicle_type": "hatchback",
+    "vehicle_year": 2015,
+    "vehicle_mileage": 26244,
+    "claimant_age": 68,
+    "years_as_customer": 4,
+    "previous_claims": 4,
+    "clean_driving_record": false,
+    "injuries": {
+      "severity": "severe injury",
+      "number_injured": 1,
+      "hospitalization_required": true,
+      "medical_treatment_cost": 2591.7855037994786
+    },
+    "damage": {
+      "vehicle_damage": [
+        "bodywork",
+        "bumper",
+        "interior"
+      ],
+      "estimated_repair_cost": 25158.359785252123,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "high",
+      "fraud_indicators_found": [
+        "multiple recent claims",
+        "inconsistent medical records"
+      ],
+      "confidence_score": 0.764,
+      "recommendation": "DENY"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-97839",
+    "policy_number": "POL7677366387",
+    "incident_date": "2026-01-05",
+    "claim_amount": 8347.42,
+    "claim_status": "under_review",
+    "incident_location": "Birmingham, West Midlands",
+    "incident_cause": "rear-end collision",
+    "incident_time": "20:49",
+    "vehicle_type": "motorcycle",
+    "vehicle_year": 2010,
+    "vehicle_mileage": 21033,
+    "claimant_age": 62,
+    "years_as_customer": 9,
+    "previous_claims": 3,
+    "clean_driving_record": true,
+    "injuries": {
+      "severity": "minor injury",
+      "number_injured": 0,
+      "hospitalization_required": false,
+      "medical_treatment_cost": 4258.554182987404
+    },
+    "damage": {
+      "vehicle_damage": [
+        "windscreen",
+        "interior",
+        "mechanical",
+        "bumper"
+      ],
+      "estimated_repair_cost": 3279.693217661607,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "low",
+      "fraud_indicators_found": [],
+      "confidence_score": 0.95,
+      "recommendation": "APPROVE"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-79728",
+    "policy_number": "POL7397631409",
+    "incident_date": "2026-01-24",
+    "claim_amount": 24413.27,
+    "claim_status": "pending",
+    "incident_location": "Leeds, West Yorkshire",
+    "incident_cause": "front-end collision",
+    "incident_time": "07:00",
+    "vehicle_type": "hatchback",
+    "vehicle_year": 2024,
+    "vehicle_mileage": 36362,
+    "claimant_age": 40,
+    "years_as_customer": 10,
+    "previous_claims": 3,
+    "clean_driving_record": false,
+    "injuries": {
+      "severity": "severe injury",
+      "number_injured": 0,
+      "hospitalization_required": true,
+      "medical_treatment_cost": 3653.059483651595
+    },
+    "damage": {
+      "vehicle_damage": [
+        "mechanical",
+        "windscreen",
+        "interior",
+        "bumper"
+      ],
+      "estimated_repair_cost": 25091.8844340908,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "medium",
+      "fraud_indicators_found": [
+        "conflicting witness statements"
+      ],
+      "confidence_score": 0.7,
+      "recommendation": "REVIEW"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-94655",
+    "policy_number": "POL5171112254",
+    "incident_date": "2025-12-27",
+    "claim_amount": 3965.72,
+    "claim_status": "under_review",
+    "incident_location": "Sheffield, South Yorkshire",
+    "incident_cause": "side impact collision",
+    "incident_time": "10:09",
+    "vehicle_type": "coupe",
+    "vehicle_year": 2011,
+    "vehicle_mileage": 95427,
+    "claimant_age": 38,
+    "years_as_customer": 13,
+    "previous_claims": 5,
+    "clean_driving_record": false,
+    "injuries": {
+      "severity": "minor injury",
+      "number_injured": 3,
+      "hospitalization_required": false,
+      "medical_treatment_cost": 3886.961214146396
+    },
+    "damage": {
+      "vehicle_damage": [
+        "windscreen",
+        "mechanical"
+      ],
+      "estimated_repair_cost": 28760.72038411361,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "high",
+      "fraud_indicators_found": [
+        "delayed claim reporting",
+        "inconsistent medical records"
+      ],
+      "confidence_score": 0.838,
+      "recommendation": "DENY"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-78942",
+    "policy_number": "POL7498525751",
+    "incident_date": "2026-01-13",
+    "claim_amount": 8639.22,
+    "claim_status": "rejected",
+    "incident_location": "Birmingham, West Midlands",
+    "incident_cause": "rear-end collision",
+    "incident_time": "04:22",
+    "vehicle_type": "SUV",
+    "vehicle_year": 2015,
+    "vehicle_mileage": 61254,
+    "claimant_age": 23,
+    "years_as_customer": 27,
+    "previous_claims": 5,
+    "clean_driving_record": true,
+    "injuries": {
+      "severity": "no injury",
+      "number_injured": 0,
+      "hospitalization_required": false,
+      "medical_treatment_cost": 0
+    },
+    "damage": {
+      "vehicle_damage": [
+        "bodywork",
+        "interior",
+        "frame"
+      ],
+      "estimated_repair_cost": 13080.550415094798,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "medium",
+      "fraud_indicators_found": [
+        "inconsistent medical records"
+      ],
+      "confidence_score": 0.7,
+      "recommendation": "REVIEW"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-31275",
+    "policy_number": "POL7718287203",
+    "incident_date": "2025-12-04",
+    "claim_amount": 27061.45,
+    "claim_status": "pending",
+    "incident_location": "Newcastle, Tyne and Wear",
+    "incident_cause": "mechanical failure",
+    "incident_time": "13:52",
+    "vehicle_type": "SUV",
+    "vehicle_year": 2020,
+    "vehicle_mileage": 29442,
+    "claimant_age": 65,
+    "years_as_customer": 19,
+    "previous_claims": 2,
+    "clean_driving_record": true,
+    "injuries": {
+      "severity": "moderate injury",
+      "number_injured": 0,
+      "hospitalization_required": false,
+      "medical_treatment_cost": 1293.6636879057921
+    },
+    "damage": {
+      "vehicle_damage": [
+        "interior",
+        "frame",
+        "windscreen"
+      ],
+      "estimated_repair_cost": 18647.790752741534,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "low",
+      "fraud_indicators_found": [],
+      "confidence_score": 0.95,
+      "recommendation": "APPROVE"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-22933",
+    "policy_number": "POL6919441100",
+    "incident_date": "2025-12-02",
+    "claim_amount": 4156.21,
+    "claim_status": "rejected",
+    "incident_location": "Sheffield, South Yorkshire",
+    "incident_cause": "parking lot incident",
+    "incident_time": "00:03",
+    "vehicle_type": "truck",
+    "vehicle_year": 2023,
+    "vehicle_mileage": 35567,
+    "claimant_age": 51,
+    "years_as_customer": 4,
+    "previous_claims": 5,
+    "clean_driving_record": false,
+    "injuries": {
+      "severity": "critical injury",
+      "number_injured": 3,
+      "hospitalization_required": true,
+      "medical_treatment_cost": 4942.367375234773
+    },
+    "damage": {
+      "vehicle_damage": [
+        "frame",
+        "bumper",
+        "interior",
+        "windscreen"
+      ],
+      "estimated_repair_cost": 12469.904794521946,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "medium",
+      "fraud_indicators_found": [
+        "delayed claim reporting"
+      ],
+      "confidence_score": 0.7,
+      "recommendation": "REVIEW"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-97224",
+    "policy_number": "POL4540919443",
+    "incident_date": "2025-12-11",
+    "claim_amount": 18690.25,
+    "claim_status": "rejected",
+    "incident_location": "Birmingham, West Midlands",
+    "incident_cause": "mechanical failure",
+    "incident_time": "02:23",
+    "vehicle_type": "coupe",
+    "vehicle_year": 2016,
+    "vehicle_mileage": 88225,
+    "claimant_age": 36,
+    "years_as_customer": 14,
+    "previous_claims": 3,
+    "clean_driving_record": true,
+    "injuries": {
+      "severity": "moderate injury",
+      "number_injured": 2,
+      "hospitalization_required": false,
+      "medical_treatment_cost": 1762.1903506345438
+    },
+    "damage": {
+      "vehicle_damage": [
+        "interior",
+        "bodywork",
+        "bumper",
+        "frame"
+      ],
+      "estimated_repair_cost": 2636.6635338776878,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "high",
+      "fraud_indicators_found": [
+        "missing supporting documentation",
+        "injuries inconsistent with damage"
+      ],
+      "confidence_score": 0.811,
+      "recommendation": "DENY"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-96670",
+    "policy_number": "POL2405821605",
+    "incident_date": "2025-11-26",
+    "claim_amount": 7251.53,
+    "claim_status": "approved",
+    "incident_location": "Leeds, West Yorkshire",
+    "incident_cause": "rear-end collision",
+    "incident_time": "02:13",
+    "vehicle_type": "coupe",
+    "vehicle_year": 2022,
+    "vehicle_mileage": 56409,
+    "claimant_age": 21,
+    "years_as_customer": 30,
+    "previous_claims": 3,
+    "clean_driving_record": false,
+    "injuries": {
+      "severity": "no injury",
+      "number_injured": 0,
+      "hospitalization_required": false,
+      "medical_treatment_cost": 0
+    },
+    "damage": {
+      "vehicle_damage": [
+        "frame",
+        "interior",
+        "mechanical",
+        "bumper"
+      ],
+      "estimated_repair_cost": 12530.831852298552,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "low",
+      "fraud_indicators_found": [],
+      "confidence_score": 0.95,
+      "recommendation": "APPROVE"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-11225",
+    "policy_number": "POL1616313719",
+    "incident_date": "2025-12-30",
+    "claim_amount": 2569.28,
+    "claim_status": "rejected",
+    "incident_location": "Liverpool, Merseyside",
+    "incident_cause": "animal strike",
+    "incident_time": "19:57",
+    "vehicle_type": "hatchback",
+    "vehicle_year": 2016,
+    "vehicle_mileage": 148356,
+    "claimant_age": 26,
+    "years_as_customer": 19,
+    "previous_claims": 4,
+    "clean_driving_record": true,
+    "injuries": {
+      "severity": "minor injury",
+      "number_injured": 2,
+      "hospitalization_required": false,
+      "medical_treatment_cost": 527.5292504420393
+    },
+    "damage": {
+      "vehicle_damage": [
+        "mechanical",
+        "frame",
+        "bumper"
+      ],
+      "estimated_repair_cost": 8756.809880369434,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "medium",
+      "fraud_indicators_found": [
+        "delayed claim reporting"
+      ],
+      "confidence_score": 0.7,
+      "recommendation": "REVIEW"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-30261",
+    "policy_number": "POL6282855346",
+    "incident_date": "2025-11-23",
+    "claim_amount": 6457.54,
+    "claim_status": "approved",
+    "incident_location": "Manchester, Greater Manchester",
+    "incident_cause": "hit-and-run",
+    "incident_time": "01:08",
+    "vehicle_type": "hatchback",
+    "vehicle_year": 2017,
+    "vehicle_mileage": 125606,
+    "claimant_age": 20,
+    "years_as_customer": 19,
+    "previous_claims": 1,
+    "clean_driving_record": true,
+    "injuries": {
+      "severity": "minor injury",
+      "number_injured": 2,
+      "hospitalization_required": false,
+      "medical_treatment_cost": 1169.7759935222234
+    },
+    "damage": {
+      "vehicle_damage": [
+        "interior"
+      ],
+      "estimated_repair_cost": 17360.51681654486,
+      "vehicle_total_loss": true
+    },
+    "fraud_assessment": {
+      "risk_level": "high",
+      "fraud_indicators_found": [
+        "delayed claim reporting",
+        "injuries inconsistent with damage"
+      ],
+      "confidence_score": 0.836,
+      "recommendation": "DENY"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-59320",
+    "policy_number": "POL1825022835",
+    "incident_date": "2026-02-08",
+    "claim_amount": 8400.29,
+    "claim_status": "approved",
+    "incident_location": "Bristol, Somerset",
+    "incident_cause": "single-vehicle accident",
+    "incident_time": "11:22",
+    "vehicle_type": "sedan",
+    "vehicle_year": 2022,
+    "vehicle_mileage": 17235,
+    "claimant_age": 37,
+    "years_as_customer": 20,
+    "previous_claims": 0,
+    "clean_driving_record": false,
+    "injuries": {
+      "severity": "no injury",
+      "number_injured": 0,
+      "hospitalization_required": false,
+      "medical_treatment_cost": 0
+    },
+    "damage": {
+      "vehicle_damage": [
+        "bodywork"
+      ],
+      "estimated_repair_cost": 16145.737781166292,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "low",
+      "fraud_indicators_found": [],
+      "confidence_score": 0.95,
+      "recommendation": "APPROVE"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-41570",
+    "policy_number": "POL3545302448",
+    "incident_date": "2025-12-08",
+    "claim_amount": 4157.34,
+    "claim_status": "under_review",
+    "incident_location": "Manchester, Greater Manchester",
+    "incident_cause": "mechanical failure",
+    "incident_time": "23:46",
+    "vehicle_type": "hatchback",
+    "vehicle_year": 2012,
+    "vehicle_mileage": 14500,
+    "claimant_age": 67,
+    "years_as_customer": 24,
+    "previous_claims": 2,
+    "clean_driving_record": false,
+    "injuries": {
+      "severity": "no injury",
+      "number_injured": 0,
+      "hospitalization_required": false,
+      "medical_treatment_cost": 0
+    },
+    "damage": {
+      "vehicle_damage": [
+        "frame",
+        "bumper",
+        "interior"
+      ],
+      "estimated_repair_cost": 1235.3073026084114,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "high",
+      "fraud_indicators_found": [
+        "missing supporting documentation",
+        "conflicting witness statements"
+      ],
+      "confidence_score": 0.865,
+      "recommendation": "DENY"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-52254",
+    "policy_number": "POL1178627129",
+    "incident_date": "2026-02-11",
+    "claim_amount": 26797.57,
+    "claim_status": "pending",
+    "incident_location": "Manchester, Greater Manchester",
+    "incident_cause": "animal strike",
+    "incident_time": "04:48",
+    "vehicle_type": "hatchback",
+    "vehicle_year": 2013,
+    "vehicle_mileage": 92861,
+    "claimant_age": 26,
+    "years_as_customer": 15,
+    "previous_claims": 2,
+    "clean_driving_record": false,
+    "injuries": {
+      "severity": "minor injury",
+      "number_injured": 2,
+      "hospitalization_required": false,
+      "medical_treatment_cost": 2084.7716368115866
+    },
+    "damage": {
+      "vehicle_damage": [
+        "frame",
+        "mechanical",
+        "bumper",
+        "bodywork"
+      ],
+      "estimated_repair_cost": 9853.86527925873,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "high",
+      "fraud_indicators_found": [
+        "injuries inconsistent with damage",
+        "inconsistent medical records",
+        "multiple recent claims"
+      ],
+      "confidence_score": 0.892,
+      "recommendation": "DENY"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-65032",
+    "policy_number": "POL1856274053",
+    "incident_date": "2025-12-08",
+    "claim_amount": 4906.71,
+    "claim_status": "under_review",
+    "incident_location": "Manchester, Greater Manchester",
+    "incident_cause": "parking lot incident",
+    "incident_time": "22:33",
+    "vehicle_type": "SUV",
+    "vehicle_year": 2019,
+    "vehicle_mileage": 87644,
+    "claimant_age": 63,
+    "years_as_customer": 3,
+    "previous_claims": 3,
+    "clean_driving_record": false,
+    "injuries": {
+      "severity": "critical injury",
+      "number_injured": 2,
+      "hospitalization_required": true,
+      "medical_treatment_cost": 435.0546386266208
+    },
+    "damage": {
+      "vehicle_damage": [
+        "windscreen",
+        "frame",
+        "mechanical",
+        "bodywork"
+      ],
+      "estimated_repair_cost": 2544.4422377241012,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "medium",
+      "fraud_indicators_found": [
+        "missing supporting documentation"
+      ],
+      "confidence_score": 0.7,
+      "recommendation": "REVIEW"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-74115",
+    "policy_number": "POL2737631531",
+    "incident_date": "2026-01-15",
+    "claim_amount": 13458.93,
+    "claim_status": "under_review",
+    "incident_location": "Manchester, Greater Manchester",
+    "incident_cause": "single-vehicle accident",
+    "incident_time": "16:05",
+    "vehicle_type": "motorcycle",
+    "vehicle_year": 2019,
+    "vehicle_mileage": 54351,
+    "claimant_age": 30,
+    "years_as_customer": 29,
+    "previous_claims": 0,
+    "clean_driving_record": false,
+    "injuries": {
+      "severity": "moderate injury",
+      "number_injured": 2,
+      "hospitalization_required": false,
+      "medical_treatment_cost": 3947.63141048528
+    },
+    "damage": {
+      "vehicle_damage": [
+        "frame"
+      ],
+      "estimated_repair_cost": 15537.434373019212,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "low",
+      "fraud_indicators_found": [],
+      "confidence_score": 0.95,
+      "recommendation": "APPROVE"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-10128",
+    "policy_number": "POL3349971385",
+    "incident_date": "2026-02-07",
+    "claim_amount": 9050.63,
+    "claim_status": "pending",
+    "incident_location": "Sheffield, South Yorkshire",
+    "incident_cause": "driver error",
+    "incident_time": "18:44",
+    "vehicle_type": "coupe",
+    "vehicle_year": 2013,
+    "vehicle_mileage": 110184,
+    "claimant_age": 79,
+    "years_as_customer": 10,
+    "previous_claims": 0,
+    "clean_driving_record": true,
+    "injuries": {
+      "severity": "moderate injury",
+      "number_injured": 3,
+      "hospitalization_required": false,
+      "medical_treatment_cost": 1981.2598665177295
+    },
+    "damage": {
+      "vehicle_damage": [
+        "interior",
+        "mechanical",
+        "bodywork",
+        "bumper"
+      ],
+      "estimated_repair_cost": 21932.560450559264,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "low",
+      "fraud_indicators_found": [],
+      "confidence_score": 0.95,
+      "recommendation": "APPROVE"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-11370",
+    "policy_number": "POL3643753730",
+    "incident_date": "2025-12-30",
+    "claim_amount": 9178.37,
+    "claim_status": "pending",
+    "incident_location": "Birmingham, West Midlands",
+    "incident_cause": "driver error",
+    "incident_time": "05:15",
+    "vehicle_type": "SUV",
+    "vehicle_year": 2020,
+    "vehicle_mileage": 19614,
+    "claimant_age": 55,
+    "years_as_customer": 10,
+    "previous_claims": 4,
+    "clean_driving_record": true,
+    "injuries": {
+      "severity": "critical injury",
+      "number_injured": 3,
+      "hospitalization_required": true,
+      "medical_treatment_cost": 4389.895908409223
+    },
+    "damage": {
+      "vehicle_damage": [
+        "windscreen",
+        "frame",
+        "bodywork",
+        "mechanical"
+      ],
+      "estimated_repair_cost": 26200.731732094508,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "high",
+      "fraud_indicators_found": [
+        "conflicting witness statements",
+        "inconsistent medical records",
+        "missing supporting documentation"
+      ],
+      "confidence_score": 0.8,
+      "recommendation": "DENY"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-37440",
+    "policy_number": "POL9516797027",
+    "incident_date": "2025-12-18",
+    "claim_amount": 29115.14,
+    "claim_status": "pending",
+    "incident_location": "Sheffield, South Yorkshire",
+    "incident_cause": "rear-end collision",
+    "incident_time": "17:21",
+    "vehicle_type": "coupe",
+    "vehicle_year": 2022,
+    "vehicle_mileage": 47271,
+    "claimant_age": 73,
+    "years_as_customer": 30,
+    "previous_claims": 2,
+    "clean_driving_record": true,
+    "injuries": {
+      "severity": "moderate injury",
+      "number_injured": 1,
+      "hospitalization_required": false,
+      "medical_treatment_cost": 209.1716262787119
+    },
+    "damage": {
+      "vehicle_damage": [
+        "frame",
+        "windscreen",
+        "interior"
+      ],
+      "estimated_repair_cost": 26334.170029292374,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "high",
+      "fraud_indicators_found": [
+        "missing supporting documentation",
+        "conflicting witness statements"
+      ],
+      "confidence_score": 0.907,
+      "recommendation": "DENY"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-44677",
+    "policy_number": "POL9397148238",
+    "incident_date": "2026-02-06",
+    "claim_amount": 3006.4,
+    "claim_status": "under_review",
+    "incident_location": "Glasgow, Scotland",
+    "incident_cause": "front-end collision",
+    "incident_time": "00:20",
+    "vehicle_type": "hatchback",
+    "vehicle_year": 2011,
+    "vehicle_mileage": 10909,
+    "claimant_age": 72,
+    "years_as_customer": 9,
+    "previous_claims": 5,
+    "clean_driving_record": true,
+    "injuries": {
+      "severity": "critical injury",
+      "number_injured": 0,
+      "hospitalization_required": true,
+      "medical_treatment_cost": 2633.819152287247
+    },
+    "damage": {
+      "vehicle_damage": [
+        "interior",
+        "bumper"
+      ],
+      "estimated_repair_cost": 20958.683105040625,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "medium",
+      "fraud_indicators_found": [
+        "injuries inconsistent with damage"
+      ],
+      "confidence_score": 0.7,
+      "recommendation": "REVIEW"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-32372",
+    "policy_number": "POL9092464861",
+    "incident_date": "2026-01-15",
+    "claim_amount": 4741.03,
+    "claim_status": "under_review",
+    "incident_location": "London, Greater London",
+    "incident_cause": "parking lot incident",
+    "incident_time": "09:57",
+    "vehicle_type": "truck",
+    "vehicle_year": 2022,
+    "vehicle_mileage": 133801,
+    "claimant_age": 51,
+    "years_as_customer": 8,
+    "previous_claims": 2,
+    "clean_driving_record": true,
+    "injuries": {
+      "severity": "severe injury",
+      "number_injured": 2,
+      "hospitalization_required": true,
+      "medical_treatment_cost": 3456.8393531844636
+    },
+    "damage": {
+      "vehicle_damage": [
+        "bumper"
+      ],
+      "estimated_repair_cost": 2363.8726969430427,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "low",
+      "fraud_indicators_found": [],
+      "confidence_score": 0.95,
+      "recommendation": "APPROVE"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-22598",
+    "policy_number": "POL8498465081",
+    "incident_date": "2025-11-22",
+    "claim_amount": 6022.81,
+    "claim_status": "pending",
+    "incident_location": "Leeds, West Yorkshire",
+    "incident_cause": "front-end collision",
+    "incident_time": "06:36",
+    "vehicle_type": "sedan",
+    "vehicle_year": 2011,
+    "vehicle_mileage": 58893,
+    "claimant_age": 78,
+    "years_as_customer": 19,
+    "previous_claims": 0,
+    "clean_driving_record": true,
+    "injuries": {
+      "severity": "no injury",
+      "number_injured": 0,
+      "hospitalization_required": false,
+      "medical_treatment_cost": 0
+    },
+    "damage": {
+      "vehicle_damage": [
+        "frame"
+      ],
+      "estimated_repair_cost": 1723.7896722054065,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "high",
+      "fraud_indicators_found": [
+        "injuries inconsistent with damage",
+        "conflicting witness statements",
+        "missing supporting documentation"
+      ],
+      "confidence_score": 0.884,
+      "recommendation": "DENY"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-64315",
+    "policy_number": "POL1886812714",
+    "incident_date": "2025-12-05",
+    "claim_amount": 9278.26,
+    "claim_status": "approved",
+    "incident_location": "London, Greater London",
+    "incident_cause": "side impact collision",
+    "incident_time": "04:19",
+    "vehicle_type": "truck",
+    "vehicle_year": 2018,
+    "vehicle_mileage": 97853,
+    "claimant_age": 57,
+    "years_as_customer": 26,
+    "previous_claims": 2,
+    "clean_driving_record": true,
+    "injuries": {
+      "severity": "critical injury",
+      "number_injured": 3,
+      "hospitalization_required": true,
+      "medical_treatment_cost": 856.0379415081776
+    },
+    "damage": {
+      "vehicle_damage": [
+        "bumper",
+        "mechanical",
+        "interior",
+        "windscreen"
+      ],
+      "estimated_repair_cost": 6357.853380822723,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "medium",
+      "fraud_indicators_found": [
+        "multiple recent claims"
+      ],
+      "confidence_score": 0.7,
+      "recommendation": "REVIEW"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-95617",
+    "policy_number": "POL7457642937",
+    "incident_date": "2025-11-29",
+    "claim_amount": 3276.96,
+    "claim_status": "pending",
+    "incident_location": "Leeds, West Yorkshire",
+    "incident_cause": "hit-and-run",
+    "incident_time": "03:58",
+    "vehicle_type": "motorcycle",
+    "vehicle_year": 2019,
+    "vehicle_mileage": 52402,
+    "claimant_age": 30,
+    "years_as_customer": 3,
+    "previous_claims": 0,
+    "clean_driving_record": true,
+    "injuries": {
+      "severity": "moderate injury",
+      "number_injured": 1,
+      "hospitalization_required": false,
+      "medical_treatment_cost": 4387.021519779464
+    },
+    "damage": {
+      "vehicle_damage": [
+        "bumper",
+        "interior"
+      ],
+      "estimated_repair_cost": 10342.679111561658,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "high",
+      "fraud_indicators_found": [
+        "injuries inconsistent with damage",
+        "missing supporting documentation",
+        "multiple recent claims"
+      ],
+      "confidence_score": 0.868,
+      "recommendation": "DENY"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-60193",
+    "policy_number": "POL8386640596",
+    "incident_date": "2026-02-17",
+    "claim_amount": 21905.93,
+    "claim_status": "under_review",
+    "incident_location": "Leeds, West Yorkshire",
+    "incident_cause": "weather-related incident",
+    "incident_time": "03:38",
+    "vehicle_type": "hatchback",
+    "vehicle_year": 2013,
+    "vehicle_mileage": 49267,
+    "claimant_age": 27,
+    "years_as_customer": 1,
+    "previous_claims": 4,
+    "clean_driving_record": true,
+    "injuries": {
+      "severity": "moderate injury",
+      "number_injured": 1,
+      "hospitalization_required": false,
+      "medical_treatment_cost": 3857.82105164315
+    },
+    "damage": {
+      "vehicle_damage": [
+        "bodywork",
+        "bumper",
+        "frame"
+      ],
+      "estimated_repair_cost": 13936.039004079359,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "low",
+      "fraud_indicators_found": [],
+      "confidence_score": 0.95,
+      "recommendation": "APPROVE"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-91044",
+    "policy_number": "POL1714677807",
+    "incident_date": "2026-01-21",
+    "claim_amount": 5183.42,
+    "claim_status": "pending",
+    "incident_location": "Leeds, West Yorkshire",
+    "incident_cause": "front-end collision",
+    "incident_time": "08:29",
+    "vehicle_type": "sedan",
+    "vehicle_year": 2014,
+    "vehicle_mileage": 66867,
+    "claimant_age": 42,
+    "years_as_customer": 5,
+    "previous_claims": 0,
+    "clean_driving_record": true,
+    "injuries": {
+      "severity": "severe injury",
+      "number_injured": 1,
+      "hospitalization_required": true,
+      "medical_treatment_cost": 480.604236065042
+    },
+    "damage": {
+      "vehicle_damage": [
+        "interior"
+      ],
+      "estimated_repair_cost": 24620.668399240396,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "medium",
+      "fraud_indicators_found": [
+        "multiple recent claims"
+      ],
+      "confidence_score": 0.7,
+      "recommendation": "REVIEW"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-98921",
+    "policy_number": "POL2478166493",
+    "incident_date": "2026-01-17",
+    "claim_amount": 3765.63,
+    "claim_status": "under_review",
+    "incident_location": "London, Greater London",
+    "incident_cause": "parking lot incident",
+    "incident_time": "06:35",
+    "vehicle_type": "hatchback",
+    "vehicle_year": 2016,
+    "vehicle_mileage": 22741,
+    "claimant_age": 50,
+    "years_as_customer": 4,
+    "previous_claims": 1,
+    "clean_driving_record": false,
+    "injuries": {
+      "severity": "severe injury",
+      "number_injured": 1,
+      "hospitalization_required": true,
+      "medical_treatment_cost": 1089.5277114265218
+    },
+    "damage": {
+      "vehicle_damage": [
+        "frame",
+        "bodywork"
+      ],
+      "estimated_repair_cost": 25225.263888439746,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "medium",
+      "fraud_indicators_found": [
+        "multiple recent claims"
+      ],
+      "confidence_score": 0.7,
+      "recommendation": "REVIEW"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-14899",
+    "policy_number": "POL4691684547",
+    "incident_date": "2025-12-18",
+    "claim_amount": 4733.16,
+    "claim_status": "rejected",
+    "incident_location": "Sheffield, South Yorkshire",
+    "incident_cause": "single-vehicle accident",
+    "incident_time": "09:24",
+    "vehicle_type": "SUV",
+    "vehicle_year": 2011,
+    "vehicle_mileage": 145437,
+    "claimant_age": 26,
+    "years_as_customer": 30,
+    "previous_claims": 5,
+    "clean_driving_record": true,
+    "injuries": {
+      "severity": "severe injury",
+      "number_injured": 1,
+      "hospitalization_required": true,
+      "medical_treatment_cost": 1582.6424150839425
+    },
+    "damage": {
+      "vehicle_damage": [
+        "bodywork",
+        "interior"
+      ],
+      "estimated_repair_cost": 3460.0828706087545,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "low",
+      "fraud_indicators_found": [],
+      "confidence_score": 0.95,
+      "recommendation": "APPROVE"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-11595",
+    "policy_number": "POL6957360802",
+    "incident_date": "2026-01-02",
+    "claim_amount": 34271.71,
+    "claim_status": "rejected",
+    "incident_location": "Newcastle, Tyne and Wear",
+    "incident_cause": "side impact collision",
+    "incident_time": "14:45",
+    "vehicle_type": "truck",
+    "vehicle_year": 2023,
+    "vehicle_mileage": 76866,
+    "claimant_age": 50,
+    "years_as_customer": 4,
+    "previous_claims": 3,
+    "clean_driving_record": false,
+    "injuries": {
+      "severity": "moderate injury",
+      "number_injured": 2,
+      "hospitalization_required": false,
+      "medical_treatment_cost": 1114.8474040020667
+    },
+    "damage": {
+      "vehicle_damage": [
+        "bodywork"
+      ],
+      "estimated_repair_cost": 24739.537491966792,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "high",
+      "fraud_indicators_found": [
+        "multiple recent claims",
+        "inconsistent medical records"
+      ],
+      "confidence_score": 0.92,
+      "recommendation": "DENY"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-53756",
+    "policy_number": "POL5854087866",
+    "incident_date": "2026-01-23",
+    "claim_amount": 43570.44,
+    "claim_status": "pending",
+    "incident_location": "Glasgow, Scotland",
+    "incident_cause": "animal strike",
+    "incident_time": "08:30",
+    "vehicle_type": "SUV",
+    "vehicle_year": 2018,
+    "vehicle_mileage": 41000,
+    "claimant_age": 73,
+    "years_as_customer": 27,
+    "previous_claims": 0,
+    "clean_driving_record": true,
+    "injuries": {
+      "severity": "minor injury",
+      "number_injured": 1,
+      "hospitalization_required": false,
+      "medical_treatment_cost": 3075.5410883275013
+    },
+    "damage": {
+      "vehicle_damage": [
+        "bumper",
+        "bodywork"
+      ],
+      "estimated_repair_cost": 14581.580961417218,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "low",
+      "fraud_indicators_found": [],
+      "confidence_score": 0.95,
+      "recommendation": "APPROVE"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-49197",
+    "policy_number": "POL6434655437",
+    "incident_date": "2026-01-19",
+    "claim_amount": 17354.87,
+    "claim_status": "pending",
+    "incident_location": "London, Greater London",
+    "incident_cause": "weather-related incident",
+    "incident_time": "12:51",
+    "vehicle_type": "coupe",
+    "vehicle_year": 2013,
+    "vehicle_mileage": 27660,
+    "claimant_age": 64,
+    "years_as_customer": 24,
+    "previous_claims": 3,
+    "clean_driving_record": true,
+    "injuries": {
+      "severity": "critical injury",
+      "number_injured": 0,
+      "hospitalization_required": true,
+      "medical_treatment_cost": 4843.490069616601
+    },
+    "damage": {
+      "vehicle_damage": [
+        "interior",
+        "frame",
+        "bodywork",
+        "bumper"
+      ],
+      "estimated_repair_cost": 23003.726871557043,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "low",
+      "fraud_indicators_found": [],
+      "confidence_score": 0.95,
+      "recommendation": "APPROVE"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-41808",
+    "policy_number": "POL6353004823",
+    "incident_date": "2025-12-24",
+    "claim_amount": 8135.53,
+    "claim_status": "under_review",
+    "incident_location": "Glasgow, Scotland",
+    "incident_cause": "driver error",
+    "incident_time": "19:45",
+    "vehicle_type": "motorcycle",
+    "vehicle_year": 2012,
+    "vehicle_mileage": 127237,
+    "claimant_age": 61,
+    "years_as_customer": 13,
+    "previous_claims": 2,
+    "clean_driving_record": true,
+    "injuries": {
+      "severity": "minor injury",
+      "number_injured": 3,
+      "hospitalization_required": false,
+      "medical_treatment_cost": 397.6334981349378
+    },
+    "damage": {
+      "vehicle_damage": [
+        "windscreen",
+        "frame"
+      ],
+      "estimated_repair_cost": 21880.793832433166,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "medium",
+      "fraud_indicators_found": [
+        "missing supporting documentation"
+      ],
+      "confidence_score": 0.7,
+      "recommendation": "REVIEW"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-27367",
+    "policy_number": "POL6938682129",
+    "incident_date": "2025-12-07",
+    "claim_amount": 31324.36,
+    "claim_status": "under_review",
+    "incident_location": "Newcastle, Tyne and Wear",
+    "incident_cause": "parking lot incident",
+    "incident_time": "05:02",
+    "vehicle_type": "sedan",
+    "vehicle_year": 2015,
+    "vehicle_mileage": 138850,
+    "claimant_age": 47,
+    "years_as_customer": 20,
+    "previous_claims": 5,
+    "clean_driving_record": true,
+    "injuries": {
+      "severity": "no injury",
+      "number_injured": 0,
+      "hospitalization_required": false,
+      "medical_treatment_cost": 0
+    },
+    "damage": {
+      "vehicle_damage": [
+        "mechanical",
+        "frame",
+        "windscreen",
+        "bodywork"
+      ],
+      "estimated_repair_cost": 29942.094316088485,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "high",
+      "fraud_indicators_found": [
+        "missing supporting documentation",
+        "multiple recent claims",
+        "injuries inconsistent with damage"
+      ],
+      "confidence_score": 0.785,
+      "recommendation": "DENY"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-89201",
+    "policy_number": "POL9376931818",
+    "incident_date": "2025-12-28",
+    "claim_amount": 2897.92,
+    "claim_status": "under_review",
+    "incident_location": "Bristol, Somerset",
+    "incident_cause": "parking lot incident",
+    "incident_time": "16:37",
+    "vehicle_type": "motorcycle",
+    "vehicle_year": 2014,
+    "vehicle_mileage": 88432,
+    "claimant_age": 49,
+    "years_as_customer": 30,
+    "previous_claims": 4,
+    "clean_driving_record": true,
+    "injuries": {
+      "severity": "moderate injury",
+      "number_injured": 1,
+      "hospitalization_required": false,
+      "medical_treatment_cost": 3660.973116130643
+    },
+    "damage": {
+      "vehicle_damage": [
+        "mechanical",
+        "bodywork",
+        "windscreen",
+        "interior"
+      ],
+      "estimated_repair_cost": 21789.10912148471,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "high",
+      "fraud_indicators_found": [
+        "injuries inconsistent with damage",
+        "multiple recent claims",
+        "inconsistent medical records"
+      ],
+      "confidence_score": 0.755,
+      "recommendation": "DENY"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-44929",
+    "policy_number": "POL1539925471",
+    "incident_date": "2026-01-23",
+    "claim_amount": 3884.55,
+    "claim_status": "pending",
+    "incident_location": "Bristol, Somerset",
+    "incident_cause": "side impact collision",
+    "incident_time": "07:28",
+    "vehicle_type": "coupe",
+    "vehicle_year": 2012,
+    "vehicle_mileage": 20365,
+    "claimant_age": 72,
+    "years_as_customer": 16,
+    "previous_claims": 0,
+    "clean_driving_record": true,
+    "injuries": {
+      "severity": "moderate injury",
+      "number_injured": 1,
+      "hospitalization_required": false,
+      "medical_treatment_cost": 312.34449843566716
+    },
+    "damage": {
+      "vehicle_damage": [
+        "bumper",
+        "interior",
+        "frame",
+        "mechanical"
+      ],
+      "estimated_repair_cost": 8242.804805042297,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "low",
+      "fraud_indicators_found": [],
+      "confidence_score": 0.95,
+      "recommendation": "APPROVE"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-62352",
+    "policy_number": "POL8916907442",
+    "incident_date": "2026-01-23",
+    "claim_amount": 3324.28,
+    "claim_status": "pending",
+    "incident_location": "Edinburgh, Scotland",
+    "incident_cause": "animal strike",
+    "incident_time": "22:15",
+    "vehicle_type": "sedan",
+    "vehicle_year": 2011,
+    "vehicle_mileage": 93333,
+    "claimant_age": 24,
+    "years_as_customer": 13,
+    "previous_claims": 4,
+    "clean_driving_record": false,
+    "injuries": {
+      "severity": "moderate injury",
+      "number_injured": 3,
+      "hospitalization_required": false,
+      "medical_treatment_cost": 3096.5205600787194
+    },
+    "damage": {
+      "vehicle_damage": [
+        "mechanical",
+        "bodywork",
+        "interior"
+      ],
+      "estimated_repair_cost": 7531.593566757364,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "low",
+      "fraud_indicators_found": [],
+      "confidence_score": 0.95,
+      "recommendation": "APPROVE"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-62588",
+    "policy_number": "POL9404583245",
+    "incident_date": "2026-01-06",
+    "claim_amount": 30598.18,
+    "claim_status": "approved",
+    "incident_location": "Edinburgh, Scotland",
+    "incident_cause": "front-end collision",
+    "incident_time": "12:16",
+    "vehicle_type": "hatchback",
+    "vehicle_year": 2023,
+    "vehicle_mileage": 77465,
+    "claimant_age": 56,
+    "years_as_customer": 30,
+    "previous_claims": 1,
+    "clean_driving_record": true,
+    "injuries": {
+      "severity": "severe injury",
+      "number_injured": 3,
+      "hospitalization_required": true,
+      "medical_treatment_cost": 100.73278127009088
+    },
+    "damage": {
+      "vehicle_damage": [
+        "windscreen",
+        "mechanical"
+      ],
+      "estimated_repair_cost": 22985.122496435597,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "high",
+      "fraud_indicators_found": [
+        "conflicting witness statements",
+        "delayed claim reporting",
+        "injuries inconsistent with damage"
+      ],
+      "confidence_score": 0.778,
+      "recommendation": "DENY"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-59052",
+    "policy_number": "POL6959607282",
+    "incident_date": "2025-12-09",
+    "claim_amount": 33532.31,
+    "claim_status": "pending",
+    "incident_location": "Sheffield, South Yorkshire",
+    "incident_cause": "side impact collision",
+    "incident_time": "22:10",
+    "vehicle_type": "truck",
+    "vehicle_year": 2016,
+    "vehicle_mileage": 124109,
+    "claimant_age": 42,
+    "years_as_customer": 28,
+    "previous_claims": 2,
+    "clean_driving_record": false,
+    "injuries": {
+      "severity": "minor injury",
+      "number_injured": 2,
+      "hospitalization_required": false,
+      "medical_treatment_cost": 4756.0701177574165
+    },
+    "damage": {
+      "vehicle_damage": [
+        "windscreen"
+      ],
+      "estimated_repair_cost": 29808.969799970324,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "low",
+      "fraud_indicators_found": [],
+      "confidence_score": 0.95,
+      "recommendation": "APPROVE"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-21470",
+    "policy_number": "POL2010620828",
+    "incident_date": "2025-12-15",
+    "claim_amount": 39515.06,
+    "claim_status": "under_review",
+    "incident_location": "Manchester, Greater Manchester",
+    "incident_cause": "parking lot incident",
+    "incident_time": "03:39",
+    "vehicle_type": "hatchback",
+    "vehicle_year": 2010,
+    "vehicle_mileage": 139063,
+    "claimant_age": 77,
+    "years_as_customer": 12,
+    "previous_claims": 5,
+    "clean_driving_record": true,
+    "injuries": {
+      "severity": "severe injury",
+      "number_injured": 2,
+      "hospitalization_required": true,
+      "medical_treatment_cost": 699.5776114790647
+    },
+    "damage": {
+      "vehicle_damage": [
+        "bumper"
+      ],
+      "estimated_repair_cost": 23205.75976075629,
+      "vehicle_total_loss": false
+    },
+    "fraud_assessment": {
+      "risk_level": "low",
+      "fraud_indicators_found": [],
+      "confidence_score": 0.95,
+      "recommendation": "APPROVE"
+    }
+  }
+]
